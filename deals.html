@@ -1,0 +1,318 @@
+<!DOCTYPE html>
+
+<html class="light" lang="de"><head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>SmartSpar | Blitzangebote &amp; Deals</title>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#595f68",
+              "inverse-surface": "#2d3131",
+              "surface-tint": "#8a5100",
+              "secondary-fixed": "#d7e3f7",
+              "on-primary-container": "#653a00",
+              "surface-dim": "#d7dbdb",
+              "on-secondary-container": "#576474",
+              "surface-container": "#ebeeee",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#181c1d",
+              "surface-bright": "#f7fafa",
+              "surface-container-low": "#f1f4f4",
+              "secondary-container": "#d4e1f5",
+              "primary-fixed": "#ffdcbd",
+              "background": "#f7fafa",
+              "inverse-on-surface": "#eef1f1",
+              "surface": "#f7fafa",
+              "surface-container-high": "#e6e9e9",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e0e3e3",
+              "on-secondary-fixed-variant": "#3c4858",
+              "outline": "#887361",
+              "on-surface-variant": "#554434",
+              "tertiary-fixed": "#dde3ee",
+              "surface-variant": "#e0e3e3",
+              "on-tertiary-container": "#3f454e",
+              "on-primary-fixed": "#2c1600",
+              "on-background": "#181c1d",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#161c24",
+              "tertiary-container": "#acb2bd",
+              "on-primary-fixed-variant": "#693c00",
+              "tertiary-fixed-dim": "#c1c7d2",
+              "primary": "#8a5100",
+              "on-error-container": "#93000a",
+              "secondary-fixed-dim": "#bbc7db",
+              "primary-fixed-dim": "#ffb86f",
+              "on-tertiary-fixed-variant": "#414750",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb86f",
+              "primary-container": "#ff9900",
+              "secondary": "#535f70",
+              "outline-variant": "#dbc2ad",
+              "on-secondary-fixed": "#101c2b"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+            display: inline-block;
+            line-height: 1;
+            text-transform: none;
+            letter-spacing: normal;
+            word-wrap: normal;
+            white-space: nowrap;
+            direction: ltr;
+        }
+        .glass-nav {
+            backdrop-filter: blur(20px);
+            -webkit-backdrop-filter: blur(20px);
+        }
+        .text-gradient-primary {
+            background: linear-gradient(135deg, #8a5100 0%, #ff9900 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+        .btn-gradient {
+            background: linear-gradient(135deg, #8a5100 0%, #ff9900 100%);
+        }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body antialiased">
+<nav class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/20 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-slate-900">SmartSpar</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="deals.html">Deals</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-home.html">Smart Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="gaming.html">Gaming</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="ueber-uns.html">Über Uns</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="newsletter.html" class="text-slate-600 hover:text-orange-500 transition-all">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</nav>
+<main class="pt-24 pb-16 px-6 max-w-7xl mx-auto">
+<!-- Hero Section -->
+<section class="mb-16">
+<div class="flex flex-col md:flex-row items-end justify-between gap-6">
+<div class="max-w-2xl">
+<span class="text-[0.6875rem] font-bold tracking-[0.05em] uppercase text-primary mb-4 block">Live Deal Feed</span>
+<h1 class="text-4xl md:text-5xl lg:text-6xl font-black tracking-tight text-on-background leading-tight mb-6">
+                        Deals &amp; Steals: <span class="text-gradient-primary">Preisfehler &amp; Blitzangebote</span>
+</h1>
+<p class="text-lg leading-relaxed text-tertiary">
+                        Unsere Redaktion scannt das Netz rund um die Uhr nach echten Preisfehlern und zeitlich begrenzten Blitzangeboten. Handverlesen, geprüft und sofort verfügbar.
+                    </p>
+</div>
+<div class="flex items-center gap-3 bg-surface-container-high px-4 py-2 rounded-full">
+<span class="flex h-2 w-2 rounded-full bg-error animate-pulse"></span>
+<span class="text-sm font-bold tracking-tight">LIVE UPDATES AKTIV</span>
+</div>
+</div>
+</section>
+<!-- Bento Filter Grid -->
+<div class="grid grid-cols-1 md:grid-cols-4 gap-4 mb-12">
+<button class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/40 transition-all group">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">bolt</span>
+<span class="font-bold">Blitzangebote</span>
+</div>
+<span class="bg-secondary-fixed text-[10px] px-2 py-0.5 rounded-full font-black">12</span>
+</button>
+<button class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/40 transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">warning</span>
+<span class="font-bold">Preisfehler</span>
+</div>
+<span class="bg-error-container text-error text-[10px] px-2 py-0.5 rounded-full font-black">2</span>
+</button>
+<button class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/40 transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">devices</span>
+<span class="font-bold">Technik</span>
+</div>
+</button>
+<button class="flex items-center justify-between p-4 bg-surface-container-lowest rounded-xl border border-outline-variant/20 hover:border-primary/40 transition-all">
+<div class="flex items-center gap-3">
+<span class="material-symbols-outlined text-primary">home</span>
+<span class="font-bold">Haushalt</span>
+</div>
+</button>
+</div>
+<!-- Deals Feed List -->
+<div class="space-y-6">
+<!-- High Priority Deal Card (Asymmetric Layout) -->
+<div class="relative group bg-surface-container-lowest rounded-xl overflow-hidden border border-outline-variant/20 flex flex-col lg:flex-row min-h-[300px]">
+<div class="absolute top-4 left-4 z-10 flex flex-col gap-2">
+<span class="bg-error text-white text-[10px] font-black px-3 py-1 rounded-full tracking-widest uppercase">Preisfehler</span>
+<div class="bg-black/80 backdrop-blur-md text-white p-2 rounded-lg flex items-center gap-2">
+<span class="material-symbols-outlined text-primary text-sm">schedule</span>
+<span class="text-xs font-mono font-bold">04:12:44</span>
+</div>
+</div>
+<div class="lg:w-1/3 relative overflow-hidden bg-white p-8 flex items-center justify-center">
+<img class="object-contain max-h-48 group-hover:scale-105 transition-transform duration-500" data-alt="High-end noise cancelling headphones on a clean background" src="https://lh3.googleusercontent.com/aida-public/AB6AXuDfeWGqq_Br7OBUtbLmAtmGDhwO-pneWS0ZaxCJq86nbMSfe6xLnoNHn-lVQDtJtHElB8pHHtFYEyfrJ9kTgUgMIhH-8ZeFYB93Z2t_Jfr1GIq0k7-gaRavcnThdw4OTZIyG9kvhCy4pKECG_MJhSPPEd56EWuTNQXBYMngIZGEO2ecCI1t6vS4BJou47z5iIBFFQ8HQIbCkj5lcqaAI0Zv3iCSoDmg2dMZLfK7iLX8rc2iZn7ph8HIFFEryATSrSyOO-hvxXn7lxg"/>
+</div>
+<div class="lg:w-2/3 p-8 flex flex-col justify-center">
+<div class="flex justify-between items-start mb-4">
+<div>
+<span class="text-[0.6875rem] font-bold text-tertiary tracking-widest uppercase mb-1 block">Audio / Sony</span>
+<h3 class="text-2xl font-black tracking-tight leading-tight">Sony WH-1000XM5 Wireless Noise Cancelling Kopfhörer</h3>
+</div>
+<div class="text-right">
+<span class="block text-sm text-tertiary line-through decoration-error/40">399,00 €</span>
+<span class="text-3xl font-black text-primary">189,00 €</span>
+</div>
+</div>
+<div class="flex flex-wrap items-center gap-6 mb-8">
+<div class="flex items-center gap-2 px-3 py-1 bg-primary-fixed rounded-full">
+<span class="material-symbols-outlined text-sm font-bold text-on-primary-fixed">trending_down</span>
+<span class="text-xs font-black text-on-primary-fixed">52% GESPART</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-tertiary">
+<span class="material-symbols-outlined text-sm">local_shipping</span>
+<span>Kostenloser Versand</span>
+</div>
+<div class="flex items-center gap-2 text-sm text-tertiary">
+<span class="material-symbols-outlined text-sm">verified</span>
+<span>Händler: Amazon DE</span>
+</div>
+</div>
+<div class="flex items-center gap-4">
+<a class="flex-1 btn-gradient text-white text-center py-4 rounded-xl font-bold tracking-tight shadow-lg shadow-primary/20 active:scale-[0.98] transition-all" href="https://www.amazon.de/s?k=Sony+WH-1000XM5&tag=aerfrypro06-21">
+                            Direkt zum Deal
+                        </a>
+<button class="p-4 rounded-xl border border-outline-variant/40 text-on-surface hover:bg-surface-container transition-colors">
+<span class="material-symbols-outlined">bookmark</span>
+</button>
+</div>
+</div>
+</div>
+<!-- Standard Deal List Row -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/20 p-4 md:p-6 flex flex-col md:flex-row items-center gap-6 group hover:border-primary/30 transition-all">
+<div class="w-full md:w-24 h-24 bg-white flex-shrink-0 flex items-center justify-center rounded-lg border border-outline-variant/10">
+<img class="w-16 h-16 object-contain" data-alt="Minimalist wrist watch" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBm-ZUjU21-afOtwaQeEW-fa9gwC_VjdIPIjsoWPUg20RRd5UyzOZLgNLKXop1yYIZbpurcJg8vruQ2OZbdjdnCRilagk_Lfauu8MLIJKcPs_2qBZcnQeEL9Adf8hnxd-SXu7Ul7rY2XhnCVFgvwWU2kdsOxPV4I5wLvLuIoSy9aQkQgeyEMlAXvD33gfm-9Wedk4yY-cxja1HflhNQOJfl29iTyPvNmvBTCKd_qAKOF_mF0SdNEOX-CUo4c8jBcAR60P-Cn5dppX0"/>
+</div>
+<div class="flex-1 w-full">
+<span class="text-[10px] font-black tracking-widest text-tertiary uppercase mb-1 block">Gadgets</span>
+<h4 class="font-bold text-lg tracking-tight group-hover:text-primary transition-colors">Garmin Venu 2S Smartwatch – Graphite/Slate</h4>
+<p class="text-sm text-tertiary line-clamp-1">GPS-Fitness-Smartwatch mit brillantem AMOLED Display und 5 Tagen Akkulaufzeit.</p>
+</div>
+<div class="flex flex-row md:flex-col items-center md:items-end gap-4 md:gap-1 w-full md:w-auto border-t md:border-t-0 pt-4 md:pt-0 border-outline-variant/10">
+<span class="text-xs text-tertiary line-through">299,00 €</span>
+<span class="text-xl font-black text-on-surface">219,00 €</span>
+<span class="bg-secondary-fixed px-2 py-0.5 rounded-full text-[10px] font-black text-on-secondary-fixed mt-1">26% GESPART</span>
+</div>
+<div class="w-full md:w-auto">
+<a class="block w-full text-center px-8 py-3 bg-secondary-container text-on-secondary-container font-bold rounded-xl text-sm whitespace-nowrap hover:bg-secondary-fixed transition-colors" href="https://www.amazon.de/s?k=Garmin+Venu+2S&tag=aerfrypro06-21">
+                        Deal öffnen
+                    </a>
+</div>
+</div>
+<!-- Standard Deal List Row 2 -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/20 p-4 md:p-6 flex flex-col md:flex-row items-center gap-6 group hover:border-primary/30 transition-all">
+<div class="w-full md:w-24 h-24 bg-white flex-shrink-0 flex items-center justify-center rounded-lg border border-outline-variant/10">
+<img class="w-16 h-16 object-contain" data-alt="Modern smartphone" src="https://lh3.googleusercontent.com/aida-public/AB6AXuBlmp3HLWP37EkE-XAtbGY_g1HQMmOzBozP7cNVieCPpWyaSxzBBixOVo75173smdsLkVnWp3uelbwL9mxCrCyUSDEi7masoKzBF4xOxdA-DtvokczSqapCA7z2cwO0DjIUjYJhbPxyb3_AtHxC1sdycJ7bMCzvAK0RYI0LB3XsXiZBfeXXtXHBLUzgEAwybxUjUPT27NI7FwJfzTuPKpqIqEQwcYcthGBzq2bPUJ0WhXV4KtjXndSSVxdrE4XhjCJn0q-Uyq_H7qk"/>
+</div>
+<div class="flex-1 w-full">
+<div class="flex items-center gap-2 mb-1">
+<span class="text-[10px] font-black tracking-widest text-tertiary uppercase block">Mobile</span>
+<span class="bg-primary/10 text-primary text-[9px] font-black px-1.5 py-0.5 rounded">HOT</span>
+</div>
+<h4 class="font-bold text-lg tracking-tight group-hover:text-primary transition-colors">Samsung Galaxy S23 (128GB) Phantom Black</h4>
+<p class="text-sm text-tertiary line-clamp-1">Kompaktes Flaggschiff mit Snapdragon 8 Gen 2 und Triple-Kamera.</p>
+</div>
+<div class="flex flex-row md:flex-col items-center md:items-end gap-4 md:gap-1 w-full md:w-auto border-t md:border-t-0 pt-4 md:pt-0 border-outline-variant/10">
+<span class="text-xs text-tertiary line-through">949,00 €</span>
+<span class="text-xl font-black text-on-surface">549,00 €</span>
+<span class="bg-error-container px-2 py-0.5 rounded-full text-[10px] font-black text-error mt-1">42% GESPART</span>
+</div>
+<div class="w-full md:w-auto">
+<a class="block w-full text-center px-8 py-3 bg-secondary-container text-on-secondary-container font-bold rounded-xl text-sm whitespace-nowrap hover:bg-secondary-fixed transition-colors" href="https://www.amazon.de/s?k=Samsung+Galaxy+S23&tag=aerfrypro06-21">
+                        Deal öffnen
+                    </a>
+</div>
+</div>
+<!-- Blitzangebot Row -->
+<div class="bg-surface-container-lowest rounded-xl border border-outline-variant/20 p-4 md:p-6 flex flex-col md:flex-row items-center gap-6 group hover:border-primary/30 transition-all">
+<div class="w-full md:w-24 h-24 bg-white flex-shrink-0 flex items-center justify-center rounded-lg border border-outline-variant/10">
+<img class="w-16 h-16 object-contain" data-alt="Powerful laptop" src="https://lh3.googleusercontent.com/aida-public/AB6AXuACbxpO8lNEMZGA-oh8fbFOA7iAez_OVl2vDgAsRAAcn3cSyKt7rar-AehUs9DJ7--YpI-Imch4RU0TeOdVpKw0WQTRS8SFF5cPx6uvStTLqv-zpebcthdfvGa9vlDIyomwaJVrgAJMi4CPbS3gF7vnWvmYSHiYQXKZ7FPJohoni_NNhAdahJKPkQFWgB9m7ljI9lXCTpdkVdfJiVQNzRodX_4y-dCuQshK7_waJZmWfEshpGlQEP8O9IVZwMcQcA7TKHxGZyXglhk"/>
+</div>
+<div class="flex-1 w-full">
+<div class="flex items-center gap-3 mb-1">
+<span class="text-[10px] font-black tracking-widest text-tertiary uppercase">Notebooks</span>
+<div class="flex items-center gap-1.5 text-error text-[10px] font-bold">
+<span class="material-symbols-outlined text-[14px]">timer</span>
+<span>Endet in: 2h 15m</span>
+</div>
+</div>
+<h4 class="font-bold text-lg tracking-tight group-hover:text-primary transition-colors">Dell XPS 13 Laptop | Intel Core i7 | 16GB RAM</h4>
+<p class="text-sm text-tertiary line-clamp-1">InfinityEdge Display, Aluminium-Gehäuse und Best-in-Class Performance.</p>
+</div>
+<div class="flex flex-row md:flex-col items-center md:items-end gap-4 md:gap-1 w-full md:w-auto border-t md:border-t-0 pt-4 md:pt-0 border-outline-variant/10">
+<span class="text-xs text-tertiary line-through">1.499,00 €</span>
+<span class="text-xl font-black text-on-surface">999,00 €</span>
+<span class="bg-secondary-fixed px-2 py-0.5 rounded-full text-[10px] font-black text-on-secondary-fixed mt-1">33% GESPART</span>
+</div>
+<div class="w-full md:w-auto">
+<a class="block w-full text-center px-8 py-3 bg-secondary-container text-on-secondary-container font-bold rounded-xl text-sm whitespace-nowrap hover:bg-secondary-fixed transition-colors" href="https://www.amazon.de/s?k=Dell+XPS+13&tag=aerfrypro06-21">
+                        Deal öffnen
+                    </a>
+</div>
+</div>
+</div>
+<!-- Load More Section -->
+<div class="mt-12 text-center">
+<button class="px-8 py-4 bg-surface-container-high rounded-full font-bold text-on-surface hover:bg-surface-dim transition-colors inline-flex items-center gap-2 group">
+                Weitere Deals laden
+                <span class="material-symbols-outlined group-hover:translate-y-1 transition-transform">expand_more</span>
+</button>
+</div>
+</main>
+<footer class="bg-slate-900 w-full mt-auto py-12">
+<div class="flex flex-col items-center gap-6 px-8 py-12 text-center max-w-7xl mx-auto">
+<a href="index.html" class="text-lg font-bold text-slate-200">SmartSpar</a>
+<p class="text-sm text-slate-400 max-w-lg">Unabhängige Produktvergleiche &amp; die besten Deals für die DACH-Region. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+<div class="bg-slate-800 h-px w-full my-4"></div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="index.html">Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="deals.html">Deals</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-home.html">Smart Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="gaming.html">Gaming</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="newsletter.html">Newsletter</a>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mt-2">
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="impressum.html">Impressum</a>
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="datenschutz.html">Datenschutz</a>
+</div>
+<p class="text-xs text-slate-500 mt-8 max-w-2xl leading-relaxed">
+© 2025 SmartSpar – Barend Jacobus de Klerk. Alle Rechte vorbehalten. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.
+</p>
+</div>
+</footer>
+</body></html>
