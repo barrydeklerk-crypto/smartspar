@@ -1,0 +1,458 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+<title>SmartSpar | Saugroboter einrichten: Erste Schritte &amp; optimale Konfiguration</title>
+<meta name="description" content="Saugroboter einrichten Anleitung ✓ App, Kartierung, No-Go-Zonen ✓ So holen Sie das Maximum heraus."/>
+<meta property="og:title" content="SmartSpar | Saugroboter einrichten: Erste Schritte &amp; optimale Konfiguration"/>
+<meta property="og:description" content="Saugroboter einrichten Anleitung ✓ App, Kartierung, No-Go-Zonen ✓ So holen Sie das Maximum heraus."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://smartspar.eu/anleitung-saugroboter-einrichten.html"/>
+<meta property="og:locale" content="de_DE"/>
+<link rel="canonical" href="https://smartspar.eu/anleitung-saugroboter-einrichten.html"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#595f68",
+              "inverse-surface": "#2d3131",
+              "surface-tint": "#8a5100",
+              "secondary-fixed": "#d7e3f7",
+              "on-primary-container": "#653a00",
+              "surface-dim": "#d7dbdb",
+              "on-secondary-container": "#576474",
+              "surface-container": "#ebeeee",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#181c1d",
+              "surface-bright": "#f7fafa",
+              "surface-container-low": "#f1f4f4",
+              "secondary-container": "#d4e1f5",
+              "primary-fixed": "#ffdcbd",
+              "background": "#f7fafa",
+              "inverse-on-surface": "#eef1f1",
+              "surface": "#f7fafa",
+              "surface-container-high": "#e6e9e9",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e0e3e3",
+              "on-secondary-fixed-variant": "#3c4858",
+              "outline": "#887361",
+              "on-surface-variant": "#554434",
+              "tertiary-fixed": "#dde3ee",
+              "surface-variant": "#e0e3e3",
+              "on-tertiary-container": "#3f454e",
+              "on-primary-fixed": "#2c1600",
+              "on-background": "#181c1d",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#161c24",
+              "tertiary-container": "#acb2bd",
+              "on-primary-fixed-variant": "#693c00",
+              "tertiary-fixed-dim": "#c1c7d2",
+              "primary": "#8a5100",
+              "on-error-container": "#93000a",
+              "secondary-fixed-dim": "#bbc7db",
+              "primary-fixed-dim": "#ffb86f",
+              "on-tertiary-fixed-variant": "#414750",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb86f",
+              "primary-container": "#ff9900",
+              "secondary": "#535f70",
+              "outline-variant": "#dbc2ad",
+              "on-secondary-fixed": "#101c2b"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 12px 40px rgba(19, 25, 33, 0.06);
+      }
+      .ghost-border {
+        outline: 1px solid rgba(219, 194, 173, 0.2);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed">
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/20 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-slate-900">SmartSpar</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="deals.html">Deals</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-home.html">Smart Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="gaming.html">Gaming</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="premium.html">Premium</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="blog.html">Blog</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="ueber-uns.html">Über Uns</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="newsletter.html" class="text-slate-600 hover:text-orange-500 transition-all">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</nav>
+
+<main class="pt-16">
+
+<!-- Hero Section -->
+<section class="bg-white py-12 md:py-20">
+<div class="max-w-4xl mx-auto px-6">
+<div class="flex items-center gap-2 mb-6">
+<a href="index.html" class="text-xs text-on-surface-variant hover:text-primary transition-colors">Home</a>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">chevron_right</span>
+<a href="smart-home.html" class="text-xs text-on-surface-variant hover:text-primary transition-colors">Smart Home</a>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">chevron_right</span>
+<span class="text-xs text-primary font-medium">Saugroboter einrichten</span>
+</div>
+
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-3 py-1 rounded-full">ANLEITUNG</span>
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold px-3 py-1 rounded-full">SAUGROBOTER</span>
+</div>
+<h1 class="text-3xl md:text-4xl font-black tracking-tight text-on-surface leading-tight mb-4">Saugroboter einrichten: Erste Schritte &amp; optimale Konfiguration</h1>
+<p class="text-on-surface-variant leading-relaxed mb-6 max-w-2xl">Ihr neuer Saugroboter ist da, aber die Einrichtung wirkt kompliziert? Diese Anleitung führt Sie in 8 Schritten von der Ladestation bis zum perfekten Reinigungsplan.</p>
+<div class="flex items-center gap-4 text-xs text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">schedule</span>
+<span>Lesezeit: 9 Min.</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">build</span>
+<span>Schwierigkeit: Einfach</span>
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">edit_note</span>
+<span>Aktualisiert: März 2025</span>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Voraussetzungen -->
+<section class="bg-surface-container py-12">
+<div class="max-w-4xl mx-auto px-6">
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 editorial-shadow">
+<h2 class="text-xl font-black tracking-tight text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">checklist</span>
+Bevor Sie starten
+</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<div>
+<p class="text-sm font-bold text-on-surface">Boden vorbereiten</p>
+<p class="text-xs text-on-surface-variant">Kabel, Socken und kleine Gegenstände vom Boden entfernen</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<div>
+<p class="text-sm font-bold text-on-surface">WLAN-Passwort bereithalten</p>
+<p class="text-xs text-on-surface-variant">2,4-GHz-Netzwerk (die meisten Roboter unterstützen kein 5 GHz)</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<div>
+<p class="text-sm font-bold text-on-surface">Smartphone bereit</p>
+<p class="text-xs text-on-surface-variant">App des Herstellers vorinstallieren (Roborock, Dreame, etc.)</p>
+</div>
+</div>
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-primary text-sm mt-0.5">check_circle</span>
+<div>
+<p class="text-sm font-bold text-on-surface">Roboter vollständig laden</p>
+<p class="text-xs text-on-surface-variant">Erste Kartierung braucht vollen Akku (ca. 4-6 Stunden laden)</p>
+</div>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Schritt-für-Schritt Anleitung -->
+<section class="bg-surface py-12">
+<div class="max-w-4xl mx-auto px-6">
+<article class="prose prose-slate max-w-none">
+
+<!-- Schritt 1 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">1</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">Ladestation richtig positionieren</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die Position der Ladestation entscheidet maßgeblich darüber, wie zuverlässig Ihr Saugroboter arbeitet. Stellen Sie die Station an einer Wand auf, die der Roboter leicht erreichen kann. Links und rechts von der Station sollten jeweils mindestens 50 cm Freiraum sein, nach vorne mindestens 1,5 Meter. So kann der Roboter die Station problemlos anfahren und andocken, ohne sich festzufahren.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Vermeiden Sie Standorte direkt neben Treppen oder auf Teppichen, da dies die Sensoren irritieren kann. Idealerweise steht die Station auf einem glatten, ebenen Boden an einer leicht zugänglichen Stelle, zum Beispiel im Flur oder Wohnzimmer. Achten Sie darauf, dass eine Steckdose in der Nähe ist, denn das Ladekabel ist bei den meisten Modellen nur etwa 1,5 Meter lang. Kleben Sie das überschüssige Kabel hinter der Station fest, damit der Roboter nicht darüber fährt.
+</p>
+<div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-4 mt-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-blue-600 text-sm mt-0.5">lightbulb</span>
+<p class="text-sm text-blue-900"><strong>Tipp:</strong> Wenn Sie eine Absaugstation haben, stellen Sie sicher, dass die Station mindestens 30 cm unter der nächsten Ablage steht. Der Absaugvorgang erzeugt Vibrationen und braucht Platz für die Entleerung.</p>
+</div>
+</div>
+</div>
+
+<!-- Schritt 2 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">2</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">App installieren und WLAN verbinden</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Laden Sie die App des Herstellers aus dem App Store oder Google Play Store herunter. Für Roborock-Modelle nutzen Sie die Roborock-App, für Dreame die Dreamehome-App. Erstellen Sie ein Konto oder melden Sie sich an. Tippen Sie auf das Plus-Symbol, um ein neues Gerät hinzuzufügen, und wählen Sie Ihr Modell aus der Liste aus. Die App führt Sie durch den Kopplungsprozess.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Wichtig: Die meisten Saugroboter arbeiten nur mit dem 2,4-GHz-WLAN-Band. Falls Ihr Router ein kombiniertes 2,4/5-GHz-Netzwerk betreibt, müssen Sie möglicherweise vorübergehend das 5-GHz-Band deaktivieren oder ein separates 2,4-GHz-Netz einrichten. Halten Sie den WLAN-Knopf am Roboter gedrückt, bis ein akustisches Signal ertönt, das den Kopplungsmodus bestätigt. Geben Sie in der App Ihr WLAN-Passwort ein und warten Sie, bis die Verbindung hergestellt ist.
+</p>
+<div class="bg-red-50 border-l-4 border-red-400 rounded-r-xl p-4 mt-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-red-600 text-sm mt-0.5">warning</span>
+<p class="text-sm text-red-900"><strong>Häufiges Problem:</strong> Falls die WLAN-Verbindung fehlschlägt, prüfen Sie, ob Ihr Smartphone im selben 2,4-GHz-Netz ist. Starten Sie den Roboter und den Router neu und versuchen Sie es erneut.</p>
+</div>
+</div>
+</div>
+
+<!-- Schritt 3 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">3</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">Erste Kartierungsfahrt starten</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die erste Kartierungsfahrt ist der wichtigste Schritt. Der Roboter fährt durch Ihre gesamte Wohnung und erstellt eine detaillierte Karte mit LiDAR- oder Kameratechnologie. Starten Sie die Kartierung idealerweise, wenn niemand in der Wohnung ist und alle Türen zu den Räumen geöffnet sind, die der Roboter reinigen soll. Entfernen Sie vorab alle potenziellen Hindernisse vom Boden: Kabel, Schuhe, Spielzeug und leichte Stühle.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Je nach Wohnungsgröße dauert die erste Kartierung 30 bis 90 Minuten. Unterbrechen Sie den Vorgang nicht, auch wenn der Roboter scheinbar ziellos fährt. Er baut die Karte systematisch auf. Nach Abschluss wird die Karte in der App angezeigt. Bei mehrstöckigen Wohnungen erstellen Sie für jede Etage eine separate Karte, indem Sie den Roboter manuell in das jeweilige Stockwerk tragen und dort eine neue Kartierung starten.
+</p>
+</div>
+
+<!-- Schritt 4 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">4</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">Räume benennen und Zonen einrichten</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Nach der Kartierung erkennt die App die einzelnen Räume automatisch und trennt sie durch farbliche Bereiche. Benennen Sie jeden Raum mit seinem tatsächlichen Namen: Wohnzimmer, Küche, Schlafzimmer, Flur und so weiter. Das ist nicht nur übersichtlicher, sondern ermöglicht auch spätere Sprachbefehle wie zum Beispiel die Anweisung, nur die Küche zu saugen.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Falls die automatische Raumtrennung nicht korrekt ist, können Sie Trennlinien manuell verschieben oder zusammenführen. Bei offenen Wohnkonzepten, wo Küche und Wohnzimmer fließend ineinander übergehen, können Sie eine manuelle Trennlinie einziehen. Innerhalb eines Raums können Sie zusätzlich spezifische Reinigungszonen definieren, zum Beispiel den Bereich unter dem Esstisch, der besonders häufig gereinigt werden soll.
+</p>
+</div>
+
+<!-- Schritt 5 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">5</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">No-Go-Bereiche definieren</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+No-Go-Zonen sind Bereiche, die der Roboter nicht befahren soll. Typische Einsatzgebiete: der Bereich um den Wassernapf des Haustieres, empfindliche Teppichfransen, niedrige Möbel, unter denen der Roboter stecken bleibt, oder der Bereich vor einer offenen Treppe. Zeichnen Sie diese Zonen in der App als Rechteck oder virtuelle Wand ein.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Zusätzlich bieten viele Modelle spezielle No-Mop-Zonen an. Diese verhindern, dass der Roboter mit aktiviertem Wischmopp über Teppiche fährt. Markieren Sie alle Teppichflächen als No-Mop-Zone, damit der Roboter dort nur saugt, aber nicht wischt. Premium-Modelle wie der Roborock S8 MaxV Ultra erkennen Teppiche sogar automatisch und heben den Mopp an, aber eine manuelle No-Mop-Zone bietet zusätzliche Sicherheit.
+</p>
+<a class="inline-flex items-center justify-center gap-2 py-3 px-6 bg-primary-container text-on-primary-container font-bold text-sm rounded-lg hover:opacity-90 transition-opacity mt-2" href="https://amzn.to/4sxsN03" target="_blank" rel="noopener noreferrer nofollow">
+Roborock Saugroboter auf Amazon ansehen
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+
+<!-- Schritt 6 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">6</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">Reinigungsplan erstellen</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Ein durchdachter Reinigungsplan nimmt Ihnen die tägliche Steuerung ab. In der App können Sie für jeden Wochentag festlegen, welche Räume zu welcher Uhrzeit gereinigt werden sollen. Ein bewährtes Schema: Die Küche wird täglich gereinigt, da dort am meisten Krümel und Schmutz anfallen. Das Wohnzimmer und der Flur werden drei- bis viermal pro Woche gereinigt. Schlafzimmer und Badezimmer reichen meist zweimal pro Woche.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Planen Sie die Reinigung auf Zeiten, in denen Sie nicht zuhause sind oder der Geräuschpegel nicht stört. Die meisten modernen Saugroboter sind mit 65 bis 70 dB zwar deutlich leiser als herkömmliche Staubsauger, aber trotzdem hörbar. Werktags um 10 Uhr oder während des Einkaufs sind ideale Zeitfenster. Aktivieren Sie die Nicht-Stören-Funktion für Nacht- und Ruhezeiten, damit der Roboter in dieser Zeit nicht startet.
+</p>
+<div class="bg-blue-50 border-l-4 border-blue-400 rounded-r-xl p-4 mt-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-blue-600 text-sm mt-0.5">lightbulb</span>
+<p class="text-sm text-blue-900"><strong>Tipp:</strong> Starten Sie die erste Woche manuell und beobachten Sie, wo der Roboter Probleme hat. Passen Sie die Karte und No-Go-Zonen an, bevor Sie den Zeitplan aktivieren.</p>
+</div>
+</div>
+</div>
+
+<!-- Schritt 7 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">7</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">Saugstärke pro Raum anpassen</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Nicht jeder Raum braucht die gleiche Saugleistung. In der App können Sie für jeden Raum individuell festlegen, mit welcher Saugstärke und Wischintensität der Roboter arbeiten soll. Für Hartböden in Küche und Flur reicht oft die niedrigste oder mittlere Stufe, während Teppiche die maximale Saugleistung benötigen. Das spart Akku und reduziert die Lautstärke.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Bei Kombirobotern mit Wischfunktion stellen Sie zusätzlich den Wasserfluss ein. Für empfindliches Parkett nutzen Sie die niedrigste Stufe, für Fliesen in Küche und Bad können Sie den maximalen Wasserfluss wählen. Manche Modelle bieten auch die Option, einen Raum mehrfach zu reinigen, zum Beispiel zweimal hin und zurück, was sich für stark verschmutzte Bereiche lohnt.
+</p>
+<a class="inline-flex items-center justify-center gap-2 py-3 px-6 bg-primary-container text-on-primary-container font-bold text-sm rounded-lg hover:opacity-90 transition-opacity mt-2" href="https://amzn.to/4lOsKdI" target="_blank" rel="noopener noreferrer nofollow">
+Dreame Saugroboter auf Amazon ansehen
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+
+<!-- Schritt 8 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-8">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container font-black text-xl">8</span>
+</div>
+<h2 class="text-xl font-black tracking-tight text-on-surface">Wartungsroutine einrichten</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Ein gut gewarteter Saugroboter liefert dauerhaft gute Ergebnisse. Richten Sie in der App Erinnerungen für die regelmäßige Wartung ein. Die Hauptbürste sollte alle zwei Wochen von verwickelten Haaren befreit werden. Die Seitenbürsten halten bei normaler Nutzung etwa drei bis sechs Monate. Der HEPA-Filter sollte alle zwei Wochen ausgeklopft und alle drei Monate ausgetauscht werden.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Bei Wischrobotern reinigen oder tauschen Sie die Wischpads nach jeder zweiten Nutzung. Modelle mit automatischer Mopp-Reinigung in der Absaugstation erledigen das zwar teilweise selbst, aber eine manuelle Kontrolle alle ein bis zwei Wochen ist trotzdem empfehlenswert. Prüfen Sie regelmäßig die Sensoren an der Unterseite und wischen Sie diese mit einem trockenen Tuch ab, damit die Navigation zuverlässig funktioniert.
+</p>
+<div class="bg-red-50 border-l-4 border-red-400 rounded-r-xl p-4 mt-4">
+<div class="flex items-start gap-2">
+<span class="material-symbols-outlined text-red-600 text-sm mt-0.5">warning</span>
+<p class="text-sm text-red-900"><strong>Achtung:</strong> Waschen Sie den HEPA-Filter niemals unter fließendem Wasser, es sei denn, der Hersteller gibt das ausdrücklich an. Die meisten Filter verlieren durch Nässe ihre Filterleistung.</p>
+</div>
+</div>
+</div>
+
+</article>
+</div>
+</section>
+
+<!-- Empfohlene Produkte -->
+<section class="bg-surface-container py-12">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">shopping_cart</span>
+Empfohlene Saugroboter
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-6 editorial-shadow text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-3">smart_toy</span>
+<h3 class="text-sm font-bold text-on-surface mb-2">Roborock S8 MaxV Ultra</h3>
+<p class="text-xs text-on-surface-variant mb-4">Premium-Saugroboter mit LiDAR, Kamera-Hinderniserkennung und vollautomatischer Absaugstation. Saugt und wischt gleichzeitig.</p>
+<a class="inline-flex items-center justify-center gap-2 py-2.5 px-6 bg-primary-container text-on-primary-container font-bold text-xs rounded-lg hover:opacity-90 transition-opacity" href="https://amzn.to/4sxsN03" target="_blank" rel="noopener noreferrer nofollow">
+Auf Amazon ansehen
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-6 editorial-shadow text-center">
+<span class="material-symbols-outlined text-primary text-4xl mb-3">vacuum</span>
+<h3 class="text-sm font-bold text-on-surface mb-2">Dreame L20 Ultra</h3>
+<p class="text-xs text-on-surface-variant mb-4">Leistungsstarker Saug- und Wischroboter mit ausfahrbarem Mopp für Ecken und automatischer Mopp-Reinigung in der Station.</p>
+<a class="inline-flex items-center justify-center gap-2 py-2.5 px-6 bg-primary-container text-on-primary-container font-bold text-xs rounded-lg hover:opacity-90 transition-opacity" href="https://amzn.to/4lOsKdI" target="_blank" rel="noopener noreferrer nofollow">
+Auf Amazon ansehen
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Author & Cross-Links -->
+<section class="bg-surface py-12">
+<div class="max-w-4xl mx-auto px-6">
+<div class="flex items-center gap-4 mb-10 pb-8 border-b border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">edit_note</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">SmartSpar Redaktion</p>
+<p class="text-xs text-on-surface-variant">März 2025</p>
+</div>
+</div>
+
+<h3 class="text-lg font-black tracking-tight text-on-surface mb-6">Weitere Anleitungen</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<a href="anleitung-philips-hue-einrichten.html" class="bg-surface-container-lowest rounded-xl ghost-border p-6 hover:editorial-shadow transition-all block">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Smart Home</span>
+<p class="text-sm font-bold text-on-surface mt-2">Philips Hue einrichten</p>
+<p class="text-xs text-on-surface-variant mt-1">Vom Auspacken bis zur Automation</p>
+</a>
+<a href="anleitung-balkonkraftwerk-montage.html" class="bg-surface-container-lowest rounded-xl ghost-border p-6 hover:editorial-shadow transition-all block">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Solar</span>
+<p class="text-sm font-bold text-on-surface mt-2">Balkonkraftwerk montieren</p>
+<p class="text-xs text-on-surface-variant mt-1">Komplette Anleitung in 8 Schritten</p>
+</a>
+<a href="smart-home.html" class="bg-surface-container-lowest rounded-xl ghost-border p-6 hover:editorial-shadow transition-all block">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">Übersicht</span>
+<p class="text-sm font-bold text-on-surface mt-2">Alle Smart Home Produkte</p>
+<p class="text-xs text-on-surface-variant mt-1">Unsere Empfehlungen im Überblick</p>
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-900 w-full mt-auto py-12">
+<div class="flex flex-col items-center gap-6 px-8 py-12 text-center max-w-7xl mx-auto">
+<a href="index.html" class="text-lg font-bold text-slate-200">SmartSpar</a>
+<p class="text-sm text-slate-400 max-w-lg">Unabhängige Produktvergleiche &amp; die besten Deals für die DACH-Region. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+<div class="bg-slate-800 h-px w-full my-4"></div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="index.html">Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="deals.html">Deals</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-home.html">Smart Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="gaming.html">Gaming</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="premium.html">Premium</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="blog.html">Blog</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="newsletter.html">Newsletter</a>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mt-2">
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="impressum.html">Impressum</a>
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="datenschutz.html">Datenschutz</a>
+</div>
+<p class="text-xs text-slate-500 mt-8 max-w-2xl leading-relaxed">
+© 2025 SmartSpar – Barend Jacobus de Klerk. Alle Rechte vorbehalten. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.
+</p>
+</div>
+</footer>
+
+</body>
+</html>

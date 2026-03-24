@@ -1,0 +1,495 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+<title>SmartSpar | Smart Home mit Alexa: Komplette Einrichtung für Einsteiger</title>
+<meta name="description" content="Smart Home mit Alexa einrichten ✓ Echo Dot, Hue, Steckdosen verbinden ✓ Routinen erstellen ✓ Schritt für Schritt."/>
+<meta property="og:title" content="SmartSpar | Smart Home mit Alexa: Komplette Einrichtung für Einsteiger"/>
+<meta property="og:description" content="Smart Home mit Alexa einrichten ✓ Echo Dot, Hue, Steckdosen verbinden ✓ Routinen erstellen ✓ Schritt für Schritt."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://smartspar.eu/anleitung-smart-home-alexa-einrichten.html"/>
+<meta property="og:locale" content="de_DE"/>
+<link rel="canonical" href="https://smartspar.eu/anleitung-smart-home-alexa-einrichten.html"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#595f68",
+              "inverse-surface": "#2d3131",
+              "surface-tint": "#8a5100",
+              "secondary-fixed": "#d7e3f7",
+              "on-primary-container": "#653a00",
+              "surface-dim": "#d7dbdb",
+              "on-secondary-container": "#576474",
+              "surface-container": "#ebeeee",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#181c1d",
+              "surface-bright": "#f7fafa",
+              "surface-container-low": "#f1f4f4",
+              "secondary-container": "#d4e1f5",
+              "primary-fixed": "#ffdcbd",
+              "background": "#f7fafa",
+              "inverse-on-surface": "#eef1f1",
+              "surface": "#f7fafa",
+              "surface-container-high": "#e6e9e9",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e0e3e3",
+              "on-secondary-fixed-variant": "#3c4858",
+              "outline": "#887361",
+              "on-surface-variant": "#554434",
+              "tertiary-fixed": "#dde3ee",
+              "surface-variant": "#e0e3e3",
+              "on-tertiary-container": "#3f454e",
+              "on-primary-fixed": "#2c1600",
+              "on-background": "#181c1d",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#161c24",
+              "tertiary-container": "#acb2bd",
+              "on-primary-fixed-variant": "#693c00",
+              "tertiary-fixed-dim": "#c1c7d2",
+              "primary": "#8a5100",
+              "on-error-container": "#93000a",
+              "secondary-fixed-dim": "#bbc7db",
+              "primary-fixed-dim": "#ffb86f",
+              "on-tertiary-fixed-variant": "#414750",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb86f",
+              "primary-container": "#ff9900",
+              "secondary": "#535f70",
+              "outline-variant": "#dbc2ad",
+              "on-secondary-fixed": "#101c2b"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 12px 40px rgba(19, 25, 33, 0.06);
+      }
+      .ghost-border {
+        outline: 1px solid rgba(219, 194, 173, 0.2);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed">
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/20 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-slate-900">SmartSpar</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="deals.html">Deals</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-home.html">Smart Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="gaming.html">Gaming</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="premium.html">Premium</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="blog.html">Blog</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="ueber-uns.html">Über Uns</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="newsletter.html" class="text-slate-600 hover:text-orange-500 transition-all">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</nav>
+
+<main class="pt-16">
+
+<!-- Hero Section -->
+<section class="bg-white py-12 md:py-20">
+<div class="max-w-4xl mx-auto px-6">
+<div class="flex items-center gap-2 mb-6">
+<a href="index.html" class="text-xs text-on-surface-variant hover:text-primary transition-colors">Home</a>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">chevron_right</span>
+<a href="smart-home.html" class="text-xs text-on-surface-variant hover:text-primary transition-colors">Smart Home</a>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">chevron_right</span>
+<span class="text-xs text-primary font-medium">Alexa einrichten</span>
+</div>
+
+<div class="flex items-center gap-3 mb-4">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-3 py-1 rounded-full">ANLEITUNG</span>
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold px-3 py-1 rounded-full">SMART HOME</span>
+</div>
+<h1 class="text-3xl md:text-4xl font-black tracking-tight text-on-surface leading-tight mb-4">Smart Home mit Alexa: Komplette Einrichtung für Einsteiger</h1>
+<p class="text-on-surface-variant leading-relaxed mb-6 max-w-2xl">Von der ersten Echo-Einrichtung bis zur fertigen Automation -- diese Anleitung führt dich Schritt für Schritt durch dein erstes Smart Home mit Amazon Alexa.</p>
+
+<div class="flex items-center gap-4 mb-6">
+<div class="flex items-center gap-2">
+<div class="w-10 h-10 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary text-sm">edit_note</span>
+</div>
+<div>
+<p class="text-xs font-bold text-on-surface">SmartSpar Redaktion</p>
+<p class="text-[10px] text-on-surface-variant">Aktualisiert: März 2025</p>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Steps Overview -->
+<section class="bg-surface-container py-12">
+<div class="max-w-4xl mx-auto px-6">
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 editorial-shadow">
+<h2 class="text-xl font-black tracking-tight text-on-surface mb-6 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">checklist</span>
+Inhalt dieser Anleitung
+</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">1</span>
+</div>
+<span class="text-sm text-on-surface">Echo Dot aufstellen &amp; verbinden</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">2</span>
+</div>
+<span class="text-sm text-on-surface">Skills aktivieren</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">3</span>
+</div>
+<span class="text-sm text-on-surface">Geräte suchen &amp; Räumen zuordnen</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">4</span>
+</div>
+<span class="text-sm text-on-surface">Gruppen erstellen</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">5</span>
+</div>
+<span class="text-sm text-on-surface">Sprachbefehle lernen</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">6</span>
+</div>
+<span class="text-sm text-on-surface">Routinen erstellen</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">7</span>
+</div>
+<span class="text-sm text-on-surface">Ring Doorbell verbinden</span>
+</div>
+<div class="flex items-center gap-3">
+<div class="w-8 h-8 rounded-lg bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-xs font-black">8</span>
+</div>
+<span class="text-sm text-on-surface">Automationen mit IFTTT</span>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Step-by-Step Guide -->
+<section class="bg-surface py-12">
+<div class="max-w-4xl mx-auto px-6">
+<article class="prose prose-slate max-w-none">
+
+<!-- Step 1 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">1</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Echo Dot aufstellen &amp; WLAN verbinden</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Dein Smart Home beginnt mit dem Echo Dot. Schließe das mitgelieferte Netzteil an und warte, bis der Lichtring orange leuchtet -- das bedeutet, der Echo ist im Einrichtungsmodus. Lade dir die Alexa App auf dein Smartphone herunter (kostenlos für iOS und Android) und melde dich mit deinem Amazon-Konto an. Die App erkennt den neuen Echo automatisch und führt dich durch die Einrichtung.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Wähle in der App dein WLAN-Netzwerk aus und gib das Passwort ein. Wichtig: Der Echo Dot unterstützt nur 2,4-GHz-Netzwerke bei der Ersteinrichtung, ein 5-GHz-Netzwerk wird möglicherweise nicht angezeigt. Falls dein Router beide Frequenzen unter demselben Namen führt, trennt der Echo das automatisch. Nach der Verbindung lädt Alexa ein Softwareupdate herunter, was einige Minuten dauern kann.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Beim Standort gilt: Stelle den Echo zentral im Raum auf, idealerweise auf Ohrhöhe und mindestens 20 cm von der Wand entfernt. So versteht Alexa deine Sprachbefehle am besten. Vermeide Standorte direkt neben Fenstern (Straßenlärm) oder neben Lautsprechern und Fernsehern, da Hintergrundgeräusche die Spracherkennung beeinträchtigen können. Für ein vollständiges Smart Home empfehlen wir mindestens einen Echo pro Etage.
+</p>
+
+<div class="mt-6 bg-blue-50 rounded-xl p-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-blue-600 mt-0.5">info</span>
+<div>
+<p class="text-sm font-bold text-blue-900 mb-1">Tipp: Echo Dot Platzierung</p>
+<p class="text-xs text-blue-800">Der Echo Dot 5. Generation hat einen nach vorne gerichteten Lautsprecher. Stelle ihn nicht in ein geschlossenes Regal, sondern auf eine offene Fläche. Für Musik im Stereo kannst du zwei Echo Dots als Stereopaar koppeln.</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Step 2 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">2</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Alexa App: Skills aktivieren (Hue, Tapo, Ring)</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Skills sind Alexas Erweiterungen -- vergleichbar mit Apps auf dem Smartphone. Damit Alexa deine Smart-Home-Geräte steuern kann, musst du den passenden Skill des Herstellers aktivieren. Gehe in der Alexa App auf "Mehr" und dann "Skills &amp; Spiele". Suche nach dem Hersteller deines Geräts, zum Beispiel "Philips Hue", "TP-Link Tapo" oder "Ring".
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Nach dem Aktivieren eines Skills wirst du aufgefordert, dein Konto beim jeweiligen Hersteller zu verknüpfen. Bei Philips Hue meldest du dich mit deinem Hue-Konto an, bei Tapo mit deinem TP-Link-Konto. Diese Kontoverknüpfung ist notwendig, damit Alexa auf deine Geräte zugreifen kann. Der Vorgang dauert nur wenige Sekunden und muss pro Hersteller nur einmal durchgeführt werden.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Für den Anfang empfehlen wir drei Skills: Philips Hue für intelligente Beleuchtung, TP-Link Tapo für smarte Steckdosen und Ring für die Türklingel. Mit diesen drei Herstellern deckst du die wichtigsten Smart-Home-Bereiche ab: Licht, Strom und Sicherheit. Später kannst du jederzeit weitere Skills hinzufügen, etwa für Saugroboter, Thermostate oder Garagentoröffner.
+</p>
+</div>
+
+<!-- Step 3 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">3</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Geräte suchen &amp; Räumen zuordnen</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Nachdem du die Skills aktiviert hast, muss Alexa deine Geräte finden. Gehe in der Alexa App auf "Geräte" und tippe auf das Plus-Symbol oben rechts. Wähle "Gerät hinzufügen" und dann die Gerätekategorie (Licht, Steckdose, Kamera usw.). Alternativ kannst du auch einfach sagen: "Alexa, suche meine Geräte." Alexa durchsucht dann alle verknüpften Skills nach neuen Geräten.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Sobald die Geräte gefunden sind, erscheinen sie in der Geräteliste. Jetzt ist der wichtige Schritt: Weise jedem Gerät einen Raum zu. Tippe auf das Gerät, dann auf "Raum" und wähle einen bestehenden Raum oder erstelle einen neuen. Typische Räume sind "Wohnzimmer", "Schlafzimmer", "Küche", "Flur" und "Bad". Die Raumzuordnung ermöglicht später Befehle wie "Alexa, mach das Licht im Wohnzimmer an."
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Gib jedem Gerät einen eindeutigen, leicht aussprechbaren Namen. Statt "Hue White Ambiance 1" ist "Stehlampe Wohnzimmer" viel praktischer. Vermeide Sonderzeichen und ähnlich klingende Namen, da Alexa diese verwechseln könnte. Je klarer die Namen, desto zuverlässiger die Sprachsteuerung im Alltag.
+</p>
+</div>
+
+<!-- Step 4 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">4</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Gruppen erstellen: "Wohnzimmer", "Schlafzimmer"</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Gruppen sind der Schlüssel zur komfortablen Steuerung. Statt jede Lampe einzeln anzusprechen, kannst du mit einer Gruppe alle Lampen eines Raums gleichzeitig steuern. Gehe in der Alexa App auf "Geräte", tippe auf das Plus-Symbol und wähle "Gruppe hinzufügen". Gib der Gruppe einen Raumnamen, zum Beispiel "Wohnzimmer", und füge alle Geräte hinzu, die sich in diesem Raum befinden.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Ordne auch den jeweiligen Echo Dot der Raumgruppe zu. Das hat einen entscheidenden Vorteil: Wenn du im Wohnzimmer stehst und sagst "Alexa, mach das Licht an", weiß Alexa durch die Gruppenzuordnung, dass du das Wohnzimmerlicht meinst -- ohne dass du den Raum extra nennen musst. Der Echo erkennt, in welchem Raum er steht, und handelt entsprechend.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Zusätzlich zu Raumgruppen kannst du benutzerdefinierte Gruppen anlegen, die raumübergreifend funktionieren. Erstelle zum Beispiel eine Gruppe "Alle Lichter" für sämtliche Lampen im Haus oder eine Gruppe "Erdgeschoss" für alle Geräte im Erdgeschoss. So kannst du mit einem Befehl wie "Alexa, Erdgeschoss aus" alles im Erdgeschoss gleichzeitig abschalten -- praktisch, wenn du ins Bett gehst.
+</p>
+</div>
+
+<!-- Step 5 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">5</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Sprachbefehle lernen</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die wichtigsten Sprachbefehle sind intuitiv. Für Lichter: "Alexa, mach das Licht an/aus", "Alexa, dimme das Licht auf 50%", "Alexa, stell das Licht auf Warmweiß". Für Steckdosen: "Alexa, schalte den Ventilator ein", "Alexa, ist die Kaffeemaschine an?". Für Szenen: "Alexa, aktiviere Filmabend" (wenn du eine Hue-Szene eingerichtet hast).
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Für die Farbsteuerung bei Hue-Lampen sagst du: "Alexa, stell das Licht auf Blau" oder "Alexa, mach das Licht wärmer." Du kannst auch die Farbtemperatur in Kelvin angeben: "Alexa, stell das Licht auf 2700 Kelvin." Für Farbwechsel in Party-Stimmung aktiviere eine Hue-Szene wie "Tropical Twilight" per Sprachbefehl.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Fortgeschrittene Befehle umfassen Timer und Erinnerungen: "Alexa, schalte den Ventilator in 30 Minuten aus" oder "Alexa, erinnere mich jeden Tag um 22 Uhr daran, die Terrassentür zu schließen." Auch Musik lässt sich mit Smart-Home-Befehlen kombinieren: "Alexa, spiel Jazz und dimme das Licht auf 30%." Je mehr du Alexa nutzt, desto natürlicher werden die Befehle.
+</p>
+</div>
+
+<!-- Step 6 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">6</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Routinen erstellen: Guten Morgen, Gute Nacht, Heimkommen</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Routinen sind das Herzstück jeder Smart-Home-Automation. Eine Routine führt mehrere Aktionen mit einem einzigen Auslöser aus. Gehe in der Alexa App auf "Mehr" und dann "Routinen". Tippe auf das Plus-Symbol, um eine neue Routine zu erstellen. Jede Routine besteht aus einem Auslöser ("Wenn...") und Aktionen ("Dann...").
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Beginne mit der "Guten Morgen"-Routine: Auslöser ist der Sprachbefehl "Alexa, guten Morgen." Als Aktionen fügst du hinzu: Licht im Schlafzimmer auf 40% und Warmweiß einschalten, Wetterbericht vorlesen, Tagesnachrichten abspielen und die Kaffeemaschine per Tapo-Steckdose einschalten. Für die "Gute Nacht"-Routine: Alle Lichter ausschalten, Steckdosen im Wohnzimmer ausschalten, Türschloss verriegeln (falls vorhanden) und einen Einschlaf-Sound abspielen.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Die "Heimkommen"-Routine kannst du mit einem Standort-Auslöser verbinden: Wenn du dich deinem Zuhause auf 200 Meter näherst, schaltet Alexa automatisch die Flurbeleuchtung ein und stellt die Heizung auf die gewünschte Temperatur. Alternativ nutzt du als Auslöser einen Bewegungssensor im Flur oder einfach den Sprachbefehl "Alexa, ich bin zu Hause." Zeitgesteuerte Routinen sind ebenfalls möglich, zum Beispiel jeden Werktag um 17:30 Uhr das Wohnzimmerlicht einschalten.
+</p>
+
+<div class="mt-6 bg-blue-50 rounded-xl p-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-blue-600 mt-0.5">info</span>
+<div>
+<p class="text-sm font-bold text-blue-900 mb-1">Tipp: Wartezeiten in Routinen</p>
+<p class="text-xs text-blue-800">Du kannst zwischen den Aktionen einer Routine Wartezeiten einfügen. So schaltet sich zum Beispiel bei "Guten Morgen" erst das Licht auf 20% ein, nach 5 Minuten auf 50% und nach 10 Minuten auf volle Helligkeit -- wie ein sanfter Sonnenaufgang.</p>
+</div>
+</div>
+</div>
+</div>
+
+<!-- Step 7 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">7</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Ring Doorbell mit Alexa verbinden</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die Ring Video Doorbell ist die perfekte Ergänzung für dein Alexa-Smart-Home. Nachdem du die Ring Doorbell über die Ring App eingerichtet und mit deinem WLAN verbunden hast, aktiviere den Ring Skill in der Alexa App. Verknüpfe dein Ring-Konto, und Alexa findet die Doorbell automatisch. Jetzt passiert Folgendes: Wenn jemand klingelt, geben alle deine Echo-Geräte einen Klingelton ab und eine Ankündigung aus.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Hast du einen Echo Show (mit Display), siehst du bei jedem Klingeln automatisch das Live-Kamerabild. Du kannst auch per Sprache nachschauen: "Alexa, zeig mir die Haustür." Die Zwei-Wege-Audio-Funktion ermöglicht es dir, direkt über den Echo mit dem Besucher zu sprechen, auch wenn du nicht zu Hause bist. Besonders praktisch: Bei Bewegungserkennung kann Alexa dich benachrichtigen und eine Routine auslösen, etwa das Flutlicht einschalten.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+In den Ring-Skill-Einstellungen kannst du festlegen, welche Echo-Geräte bei Klingeln reagieren sollen und welche nicht. Nachts möchtest du vielleicht nur den Echo im Schlafzimmer benachrichtigen, nicht den im Kinderzimmer. Erstelle dafür eine Routine: Zwischen 22 und 7 Uhr soll bei Ring-Erkennung nur eine leise Benachrichtigung auf dem Echo im Schlafzimmer erfolgen.
+</p>
+</div>
+
+<!-- Step 8 -->
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<div class="flex items-center gap-4 mb-6">
+<div class="w-12 h-12 rounded-xl bg-primary-container flex items-center justify-center flex-shrink-0">
+<span class="text-on-primary-container text-lg font-black">8</span>
+</div>
+<h2 class="text-2xl font-black tracking-tight text-on-surface">Automationen mit IFTTT erweitern</h2>
+</div>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+IFTTT (If This Then That) erweitert die Möglichkeiten deines Alexa-Smart-Homes weit über die Standardfunktionen hinaus. Mit IFTTT verbindest du Alexa mit Diensten, die keine native Alexa-Unterstützung haben: Google Sheets, Telegram, Webhooks, Smart-Waagen und vieles mehr. Erstelle dir ein kostenloses IFTTT-Konto und verbinde es in den Einstellungen mit deinem Amazon-Konto.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Praktische Beispiele: Erstelle einen IFTTT-Applet, der bei dem Befehl "Alexa, trigger Einkaufsliste" einen neuen Eintrag in deine Google-Tabelle schreibt. Oder lasse dir eine Telegram-Nachricht schicken, wenn Alexa eine Bewegung an deiner Ring Doorbell erkennt, während du nicht zu Hause bist. Auch Standort-basierte Automationen sind möglich: Wenn du das Büro verlässt, sendet IFTTT einen Befehl an Alexa, die dann die Heizung zu Hause hochfährt.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Für fortgeschrittene Nutzer bietet IFTTT auch Webhook-Integrationen, mit denen du nahezu jedes internetfähige Gerät ansprechen kannst. Der kostenlose IFTTT-Plan erlaubt bis zu 5 Applets, der Pro-Plan bietet unbegrenzte Automatisierungen und Mehrschrittaktionen. Für die meisten Einsteiger reichen die 5 kostenlosen Applets, um die spannendsten Automatisierungen umzusetzen.
+</p>
+
+<div class="mt-6 bg-amber-50 rounded-xl p-6">
+<div class="flex items-start gap-3">
+<span class="material-symbols-outlined text-amber-600 mt-0.5">warning</span>
+<div>
+<p class="text-sm font-bold text-amber-900 mb-1">Hinweis: Datenschutz bei IFTTT</p>
+<p class="text-xs text-amber-800">IFTTT ist ein Drittanbieter-Dienst, der auf deine Alexa-Daten zugreift. Prüfe die Berechtigungen sorgfältig und aktiviere nur die Applets, die du wirklich brauchst. Du kannst die IFTTT-Verbindung jederzeit in der Alexa App unter "Skills" wieder trennen.</p>
+</div>
+</div>
+</div>
+</div>
+
+</article>
+</div>
+</section>
+
+<!-- Product Recommendations -->
+<section class="bg-surface-container py-12">
+<div class="max-w-4xl mx-auto px-6">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-8 flex items-center gap-2">
+<span class="material-symbols-outlined text-primary">recommend</span>
+Unsere Empfehlungen
+</h2>
+<div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6">
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-6 editorial-shadow">
+<div class="text-center mb-4">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-3 py-1 rounded-full">ZENTRALE</span>
+</div>
+<h3 class="text-base font-black text-on-surface mb-2">Echo Dot 5. Gen</h3>
+<p class="text-xs text-on-surface-variant mb-4">Der perfekte Einstieg ins Smart Home. Kompakter Lautsprecher mit verbessertem Klang und Alexa-Sprachsteuerung.</p>
+<a class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 bg-primary-container text-on-primary-container font-bold rounded-lg hover:opacity-90 transition-opacity text-xs" href="https://amzn.to/4t3XU2T" target="_blank" rel="noopener noreferrer nofollow">
+Auf Amazon ansehen
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-6 editorial-shadow">
+<div class="text-center mb-4">
+<span class="bg-green-100 text-green-800 text-[10px] font-bold px-3 py-1 rounded-full">LICHT</span>
+</div>
+<h3 class="text-base font-black text-on-surface mb-2">Philips Hue Bridge</h3>
+<p class="text-xs text-on-surface-variant mb-4">Die Bridge verbindet bis zu 50 Hue-Lampen und ermöglicht erweiterte Automationen, Szenen und App-Steuerung.</p>
+<a class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 bg-primary-container text-on-primary-container font-bold rounded-lg hover:opacity-90 transition-opacity text-xs" href="https://amzn.to/47k1NIV" target="_blank" rel="noopener noreferrer nofollow">
+Auf Amazon ansehen
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-6 editorial-shadow">
+<div class="text-center mb-4">
+<span class="bg-blue-100 text-blue-800 text-[10px] font-bold px-3 py-1 rounded-full">STECKDOSE</span>
+</div>
+<h3 class="text-base font-black text-on-surface mb-2">TP-Link Tapo P115</h3>
+<p class="text-xs text-on-surface-variant mb-4">Smarte Steckdose mit Energiemessung. Per Alexa oder App steuerbar. Ideal für Kaffeemaschine, Lampe oder Ventilator.</p>
+<a class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 bg-primary-container text-on-primary-container font-bold rounded-lg hover:opacity-90 transition-opacity text-xs" href="https://amzn.to/47hTmh4" target="_blank" rel="noopener noreferrer nofollow">
+Auf Amazon ansehen
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-6 editorial-shadow">
+<div class="text-center mb-4">
+<span class="bg-amber-100 text-amber-800 text-[10px] font-bold px-3 py-1 rounded-full">SICHERHEIT</span>
+</div>
+<h3 class="text-base font-black text-on-surface mb-2">Ring Video Doorbell</h3>
+<p class="text-xs text-on-surface-variant mb-4">Video-Türklingel mit HD-Kamera, Bewegungserkennung und Zwei-Wege-Audio. Perfekt in Alexa integriert.</p>
+<a class="inline-flex items-center justify-center gap-2 w-full py-3 px-4 bg-primary-container text-on-primary-container font-bold rounded-lg hover:opacity-90 transition-opacity text-xs" href="https://amzn.to/4bFLY0m" target="_blank" rel="noopener noreferrer nofollow">
+Auf Amazon ansehen
+<span class="material-symbols-outlined text-xs">open_in_new</span>
+</a>
+</div>
+
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-900 w-full mt-auto py-12">
+<div class="flex flex-col items-center gap-6 px-8 py-12 text-center max-w-7xl mx-auto">
+<a href="index.html" class="text-lg font-bold text-slate-200">SmartSpar</a>
+<p class="text-sm text-slate-400 max-w-lg">Unabhängige Produktvergleiche &amp; die besten Deals für die DACH-Region. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+<div class="bg-slate-800 h-px w-full my-4"></div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="index.html">Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="deals.html">Deals</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-home.html">Smart Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="gaming.html">Gaming</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="premium.html">Premium</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="blog.html">Blog</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="newsletter.html">Newsletter</a>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mt-2">
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="impressum.html">Impressum</a>
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="datenschutz.html">Datenschutz</a>
+</div>
+<p class="text-xs text-slate-500 mt-8 max-w-2xl leading-relaxed">
+© 2025 SmartSpar – Barend Jacobus de Klerk. Alle Rechte vorbehalten. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.
+</p>
+</div>
+</footer>
+
+</body>
+</html>
