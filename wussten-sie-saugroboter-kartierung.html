@@ -1,0 +1,326 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<link rel="icon" type="image/svg+xml" href="favicon.svg"/>
+<title>SmartSpar | Wussten Sie schon? Ihr Saugroboter erstellt eine 3D-Karte Ihrer Wohnung</title>
+<meta name="description" content="Saugroboter Kartierung ✓ Wie LiDAR und KI Ihre Wohnung vermessen ✓ Was der Roboter wirklich über Ihr Zuhause weiß."/>
+<meta property="og:title" content="SmartSpar | Wussten Sie schon? Ihr Saugroboter erstellt eine 3D-Karte Ihrer Wohnung"/>
+<meta property="og:description" content="Saugroboter Kartierung ✓ Wie LiDAR und KI Ihre Wohnung vermessen ✓ Was der Roboter wirklich über Ihr Zuhause weiß."/>
+<meta property="og:type" content="article"/>
+<meta property="og:url" content="https://smartspar.eu/wussten-sie-saugroboter-kartierung.html"/>
+<meta property="og:locale" content="de_DE"/>
+<link rel="canonical" href="https://smartspar.eu/wussten-sie-saugroboter-kartierung.html"/>
+<script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800;900&amp;display=swap" rel="stylesheet"/>
+<link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap" rel="stylesheet"/>
+<script id="tailwind-config">
+      tailwind.config = {
+        darkMode: "class",
+        theme: {
+          extend: {
+            colors: {
+              "surface-container-lowest": "#ffffff",
+              "error": "#ba1a1a",
+              "tertiary": "#595f68",
+              "inverse-surface": "#2d3131",
+              "surface-tint": "#8a5100",
+              "secondary-fixed": "#d7e3f7",
+              "on-primary-container": "#653a00",
+              "surface-dim": "#d7dbdb",
+              "on-secondary-container": "#576474",
+              "surface-container": "#ebeeee",
+              "on-tertiary": "#ffffff",
+              "on-surface": "#181c1d",
+              "surface-bright": "#f7fafa",
+              "surface-container-low": "#f1f4f4",
+              "secondary-container": "#d4e1f5",
+              "primary-fixed": "#ffdcbd",
+              "background": "#f7fafa",
+              "inverse-on-surface": "#eef1f1",
+              "surface": "#f7fafa",
+              "surface-container-high": "#e6e9e9",
+              "on-error": "#ffffff",
+              "error-container": "#ffdad6",
+              "surface-container-highest": "#e0e3e3",
+              "on-secondary-fixed-variant": "#3c4858",
+              "outline": "#887361",
+              "on-surface-variant": "#554434",
+              "tertiary-fixed": "#dde3ee",
+              "surface-variant": "#e0e3e3",
+              "on-tertiary-container": "#3f454e",
+              "on-primary-fixed": "#2c1600",
+              "on-background": "#181c1d",
+              "on-primary": "#ffffff",
+              "on-tertiary-fixed": "#161c24",
+              "tertiary-container": "#acb2bd",
+              "on-primary-fixed-variant": "#693c00",
+              "tertiary-fixed-dim": "#c1c7d2",
+              "primary": "#8a5100",
+              "on-error-container": "#93000a",
+              "secondary-fixed-dim": "#bbc7db",
+              "primary-fixed-dim": "#ffb86f",
+              "on-tertiary-fixed-variant": "#414750",
+              "on-secondary": "#ffffff",
+              "inverse-primary": "#ffb86f",
+              "primary-container": "#ff9900",
+              "secondary": "#535f70",
+              "outline-variant": "#dbc2ad",
+              "on-secondary-fixed": "#101c2b"
+            },
+            fontFamily: {
+              "headline": ["Inter"],
+              "body": ["Inter"],
+              "label": ["Inter"]
+            },
+            borderRadius: {"DEFAULT": "0.125rem", "lg": "0.25rem", "xl": "0.5rem", "full": "0.75rem"},
+          },
+        },
+      }
+    </script>
+<style>
+      .material-symbols-outlined {
+        font-variation-settings: 'FILL' 0, 'wght' 400, 'GRAD' 0, 'opsz' 24;
+      }
+      .editorial-shadow {
+        box-shadow: 0 12px 40px rgba(19, 25, 33, 0.06);
+      }
+      .ghost-border {
+        outline: 1px solid rgba(219, 194, 173, 0.2);
+      }
+    </style>
+</head>
+<body class="bg-background text-on-background font-body selection:bg-primary-fixed">
+
+<!-- Navigation -->
+<nav class="fixed top-0 w-full z-50 bg-white/85 backdrop-blur-md border-b border-slate-200/20 shadow-sm">
+<div class="flex justify-between items-center h-16 px-6 max-w-7xl mx-auto">
+<a href="index.html" class="text-2xl font-black tracking-tighter text-slate-900">SmartSpar</a>
+<div class="hidden md:flex items-center gap-8">
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="index.html">Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="deals.html">Deals</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-home.html">Smart Home</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="gaming.html">Gaming</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="premium.html">Premium</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="blog.html">Blog</a>
+<a class="text-slate-600 hover:text-slate-900 font-sans text-sm tracking-tight transition-colors duration-200" href="ueber-uns.html">Über Uns</a>
+</div>
+<div class="flex items-center gap-4">
+<a href="newsletter.html" class="text-slate-600 hover:text-orange-500 transition-all">
+<span class="material-symbols-outlined">mail</span>
+</a>
+</div>
+</div>
+</nav>
+
+<main class="pt-16">
+
+<!-- Hero Section -->
+<section class="bg-white py-12 md:py-20">
+<div class="max-w-4xl mx-auto px-6">
+<div class="flex items-center gap-2 mb-6">
+<a href="index.html" class="text-xs text-on-surface-variant hover:text-primary transition-colors">Home</a>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">chevron_right</span>
+<a href="blog.html" class="text-xs text-on-surface-variant hover:text-primary transition-colors">Blog</a>
+<span class="material-symbols-outlined text-xs text-on-surface-variant">chevron_right</span>
+<span class="text-xs text-primary font-medium">Saugroboter Kartierung</span>
+</div>
+
+<div class="flex items-center gap-3 mb-6">
+<span class="bg-primary-container text-on-primary-container text-[10px] font-bold px-3 py-1 rounded-full">WUSSTEN SIE SCHON?</span>
+<span class="bg-surface-container text-on-surface-variant text-[10px] font-bold px-3 py-1 rounded-full">SMART HOME</span>
+</div>
+
+<h1 class="text-3xl md:text-4xl font-black tracking-tight text-on-surface leading-tight mb-4">Wussten Sie schon? Ihr Saugroboter erstellt eine 3D-Karte Ihrer Wohnung</h1>
+<p class="text-on-surface-variant leading-relaxed mb-6 text-lg">Jedes Mal, wenn Ihr Saugroboter losfährt, vermisst er Ihre Wohnung millimetergenau. Was genau dabei passiert -- und was der Hersteller mit diesen Daten macht -- überrascht die meisten Nutzer.</p>
+
+<div class="flex items-center gap-4 text-xs text-on-surface-variant">
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">calendar_month</span>
+März 2025
+</div>
+<div class="flex items-center gap-1">
+<span class="material-symbols-outlined text-sm">timer</span>
+7 Min. Lesezeit
+</div>
+</div>
+</div>
+</section>
+
+<!-- Article Content -->
+<section class="bg-surface py-12">
+<div class="max-w-4xl mx-auto px-6">
+<article class="prose prose-slate max-w-none">
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<p class="text-on-surface-variant leading-relaxed mb-6 text-lg font-medium">
+Er fährt leise durch Ihre Wohnung, umrundet Möbel, findet seinen Weg zurück zur Ladestation -- und erstellt dabei eine detaillierte Karte Ihres Zuhauses, die Sie wahrscheinlich noch nie wirklich angesehen haben. Moderne Saugroboter wie der <a href="https://amzn.to/4sxsN03" target="_blank" rel="noopener noreferrer nofollow" class="text-primary hover:underline font-semibold">Roborock S8 MaxV Ultra</a> oder der <a href="https://amzn.to/4lOsKdI" target="_blank" rel="noopener noreferrer nofollow" class="text-primary hover:underline font-semibold">Dreame X50 Ultra</a> sind längst keine einfachen Staubsauger mehr. Sie sind hochentwickelte Kartierungsmaschinen mit erstaunlichen Fähigkeiten.
+</p>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-6">LiDAR: Dieselbe Technologie wie in selbstfahrenden Autos</h2>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Der kleine rotierende Turm auf der Oberseite Ihres Premium-Saugroboters ist kein Designelement -- es ist ein LiDAR-Sensor, wie er in ähnlicher Form auch in selbstfahrenden Autos, Drohnen und bei der Geländevermessung zum Einsatz kommt. LiDAR steht für Light Detection and Ranging. Der Sensor sendet unsichtbare Laserstrahlen aus, die von Wänden, Möbeln und Gegenständen reflektiert werden. Anhand der Laufzeit dieser Strahlen berechnet der Roboter die exakte Entfernung zu jedem Objekt -- und das bis zu 2.000 Mal pro Sekunde.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Aus diesen Tausenden von Messpunkten entsteht eine hochpräzise Karte Ihrer Wohnung. Die Genauigkeit liegt bei modernen Geräten bei wenigen Zentimetern. Der Roboter kennt nach seinem ersten Durchgang die Position jeder Wand, jedes Möbelstücks und jeder Türöffnung. Bei jedem weiteren Reinigungsvorgang wird diese Karte verfeinert und aktualisiert.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Was viele nicht wissen: Diese Karte enthält nicht nur den Grundriss, sondern auch Informationen über die Höhe von Hindernissen, die Position von Teppichen (anhand des Untergrundwiderstands) und sogar die Art des Bodens in verschiedenen Bereichen. Der Roboter weiß genau, wo Ihr Parkett aufhört und die Fliesen anfangen.
+</p>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-6">KI-gestützte Objekterkennung: Der Roboter sieht, was auf dem Boden liegt</h2>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die neueste Generation von Saugrobotern geht weit über reine Kartierung hinaus. Modelle wie der <a href="https://amzn.to/4sxsN03" target="_blank" rel="noopener noreferrer nofollow" class="text-primary hover:underline font-semibold">Roborock S8 MaxV Ultra</a> sind mit Frontkameras und KI-Chips ausgestattet, die Objekte auf dem Boden in Echtzeit erkennen und klassifizieren können. Schuhe, Kabel, Socken, Spielzeug, Tierexkremente -- der Roboter erkennt sie und fährt vorsichtig drumherum.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Diese Objekterkennung funktioniert über neuronale Netzwerke, die mit Hunderttausenden von Bildern trainiert wurden. Der Roboter fotografiert das Hindernis, vergleicht es in Millisekunden mit seiner Datenbank und entscheidet dann, ob er es umfahren, vorsichtig antippen oder komplett meiden soll. Manche Modelle speichern sogar die Position erkannter Objekte in der Karte und warnen Sie per App-Benachrichtigung.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Besonders beeindruckend: Einige Hersteller nutzen diese Daten, um die KI kontinuierlich zu verbessern. Das bedeutet, dass Ihr Roboter über Software-Updates buchstäblich klüger wird -- er erkennt mit der Zeit immer mehr Objekttypen und reagiert immer präziser.
+</p>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-6">Raumidentifikation: Der Roboter weiß, welches Zimmer welches ist</h2>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Noch überraschender: Moderne Saugroboter erkennen automatisch, in welchem Raum sie sich befinden -- und sie können Räume sogar nach Typ klassifizieren. Die KI-Algorithmen analysieren die Form des Raumes, die Anordnung der Möbel und weitere Merkmale und schlagen dann Bezeichnungen wie Wohnzimmer, Schlafzimmer, Küche oder Badezimmer vor. In vielen Fällen liegt der Roboter damit richtig.
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Diese automatische Raumidentifikation ermöglicht gezielte Reinigungsaufträge per Sprachbefehl. Wer einen kompatiblen Sprachassistenten nutzt, kann einfach sagen: "Sauge das Wohnzimmer" -- und der Roboter fährt direkt dorthin, ohne vorher durch die gesamte Wohnung navigieren zu müssen. Er kennt den optimalen Weg und weiß exakt, wo das Wohnzimmer beginnt und endet.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Darüber hinaus merkt sich der Roboter raumspezifische Einstellungen. Im Flur saugt er mit voller Leistung, im Schlafzimmer fährt er den Leise-Modus, und in der Küche aktiviert er automatisch die Wischfunktion. All das geschieht vollautomatisch, basierend auf der gespeicherten Karte und den zugewiesenen Raumprofilen.
+</p>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-6">Mehrstöckige Kartierung: Ein Roboter, mehrere Etagen</h2>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Wer in einem mehrstöckigen Haus lebt, hat eine angenehme Überraschung: Premium-Saugroboter können mehrere Etagen-Karten gleichzeitig speichern. Der <a href="https://amzn.to/4lOsKdI" target="_blank" rel="noopener noreferrer nofollow" class="text-primary hover:underline font-semibold">Dreame X50 Ultra</a> beispielsweise speichert bis zu vier verschiedene Etagen-Karten. Wenn Sie den Roboter in ein anderes Stockwerk tragen, erkennt er anhand seiner Sensordaten automatisch, auf welcher Etage er sich befindet, und lädt die passende Karte.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Das bedeutet: Sie brauchen keinen separaten Roboter für jede Etage. Ein einziges Gerät kennt Ihr gesamtes Haus und reinigt auf jeder Etage mit den individuell gespeicherten Einstellungen. Die Karten werden unabhängig voneinander gespeichert und aktualisiert. Stellen Sie den Roboter auf eine andere Etage, orientiert er sich innerhalb weniger Sekunden und startet die Reinigung ohne zusätzliche Kartierungsfahrt.
+</p>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-6">Datenschutz: Was passiert mit der Karte Ihrer Wohnung?</h2>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Hier wird es ernst: Die detaillierte Karte Ihrer Wohnung -- einschließlich Raumgrößen, Möbelanordnung und Nutzungsmuster -- ist ein sensibles Datum. Wenn Sie in der App den Grundriss Ihrer Wohnung sehen können, liegt diese Karte in der Regel auf den Cloud-Servern des Herstellers. Das wirft berechtigte Fragen auf: Wer hat Zugriff auf diese Daten? Werden sie für andere Zwecke genutzt? Und was passiert damit, wenn Sie den Roboter verkaufen?
+</p>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die gute Nachricht: Die meisten namhaften Hersteller wie Roborock und Dreame haben ihre Datenschutzrichtlinien in den letzten Jahren deutlich verbessert. Karten werden verschlüsselt übertragen und gespeichert, und viele Modelle bieten mittlerweile die Option, die Kartendaten ausschließlich lokal auf dem Gerät zu speichern. Roborock betont beispielsweise, dass Kameradaten nur auf dem Gerät verarbeitet und nicht in die Cloud übertragen werden.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Ein wichtiger Tipp: Bevor Sie einen Saugroboter verkaufen oder verschenken, setzen Sie ihn unbedingt auf Werkseinstellungen zurück. Damit werden alle gespeicherten Karten, WLAN-Zugangsdaten und Nutzungsprofile gelöscht. Die meisten Apps bieten zudem die Möglichkeit, Ihr Konto und alle damit verbundenen Daten vollständig zu löschen -- nutzen Sie diese Option.
+</p>
+</div>
+
+<div class="bg-surface-container-lowest rounded-2xl ghost-border p-8 md:p-12 editorial-shadow mb-10">
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-6">Fazit: Staunen statt Sorgen</h2>
+<p class="text-on-surface-variant leading-relaxed mb-4">
+Die Kartierungstechnologie in modernen Saugrobotern ist faszinierend und für die meisten Nutzer ein enormer Komfortgewinn. Wer sich für ein Modell mit LiDAR und KI-Objekterkennung entscheidet, bekommt einen Roboter, der nicht blind durch die Wohnung irrt, sondern systematisch, effizient und intelligent reinigt. Die Investition in ein Premium-Modell lohnt sich gerade wegen dieser Technologie -- denn sie spart Zeit, schont Möbel und liefert bessere Reinigungsergebnisse.
+</p>
+<p class="text-on-surface-variant leading-relaxed">
+Achten Sie bei der Auswahl auf einen Hersteller mit transparenter Datenschutzpolitik, und nehmen Sie sich fünf Minuten Zeit, die Privatsphäre-Einstellungen in der App nach Ihren Wünschen anzupassen. Dann können Sie die beeindruckende Technologie in Ihrem kleinen Helfer voll genießen.
+</p>
+</div>
+
+</article>
+</div>
+</section>
+
+<!-- CTA Section -->
+<section class="bg-surface-container py-12">
+<div class="max-w-4xl mx-auto px-6">
+<div class="bg-inverse-surface rounded-2xl p-8 md:p-12">
+<div class="text-center">
+<h2 class="text-2xl font-black tracking-tight text-white mb-4">Die intelligentesten Saugroboter 2025</h2>
+<p class="text-slate-300 leading-relaxed mb-6 max-w-2xl mx-auto">
+Premium-Saugroboter mit LiDAR-Kartierung, KI-Objekterkennung und automatischer Entleerung. Reinigung, die sich Ihrer Wohnung anpasst.
+</p>
+<div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+<a class="inline-flex items-center justify-center gap-2 py-3.5 px-8 bg-primary-container text-on-primary-container font-bold rounded-lg hover:opacity-90 transition-opacity" href="https://amzn.to/4sxsN03" target="_blank" rel="noopener noreferrer nofollow">
+Roborock S8 MaxV Ultra
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+<a class="inline-flex items-center justify-center gap-2 py-3.5 px-8 bg-white/10 text-white font-bold rounded-lg hover:bg-white/20 transition-colors" href="https://amzn.to/4lOsKdI" target="_blank" rel="noopener noreferrer nofollow">
+Dreame X50 Ultra
+<span class="material-symbols-outlined text-sm">open_in_new</span>
+</a>
+</div>
+</div>
+</div>
+</div>
+</section>
+
+<!-- Cross-Links -->
+<section class="bg-surface py-12">
+<div class="max-w-4xl mx-auto px-6">
+<div class="flex items-center gap-4 mb-10 pb-8 border-b border-outline-variant/20">
+<div class="w-12 h-12 rounded-full bg-primary-container/20 flex items-center justify-center">
+<span class="material-symbols-outlined text-primary">edit_note</span>
+</div>
+<div>
+<p class="text-sm font-bold text-on-surface">SmartSpar Redaktion</p>
+<p class="text-xs text-on-surface-variant">März 2025</p>
+</div>
+</div>
+
+<h3 class="text-lg font-black tracking-tight text-on-surface mb-6">Weitere spannende Fakten</h3>
+<div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+<a href="wussten-sie-balkonkraftwerk-winter.html" class="bg-surface-container-lowest rounded-xl ghost-border p-6 hover:editorial-shadow transition-all block">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">WUSSTEN SIE SCHON?</span>
+<p class="text-sm font-bold text-on-surface mt-2">Balkonkraftwerk im Winter</p>
+<p class="text-xs text-on-surface-variant mt-1">Warum Kälte gut für Ihre Solarzellen ist</p>
+</a>
+<a href="wussten-sie-oled-einbrennen.html" class="bg-surface-container-lowest rounded-xl ghost-border p-6 hover:editorial-shadow transition-all block">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">WUSSTEN SIE SCHON?</span>
+<p class="text-sm font-bold text-on-surface mt-2">OLED Einbrennen 2025</p>
+<p class="text-xs text-on-surface-variant mt-1">Warum Sie sich keine Sorgen mehr machen müssen</p>
+</a>
+<a href="smart-home.html" class="bg-surface-container-lowest rounded-xl ghost-border p-6 hover:editorial-shadow transition-all block">
+<span class="text-[10px] font-bold text-primary uppercase tracking-widest">KATEGORIE</span>
+<p class="text-sm font-bold text-on-surface mt-2">Smart Home Produkte</p>
+<p class="text-xs text-on-surface-variant mt-1">Alle smarten Helfer im Überblick</p>
+</a>
+</div>
+</div>
+</section>
+
+</main>
+
+<!-- Footer -->
+<footer class="bg-slate-900 w-full mt-auto py-12">
+<div class="flex flex-col items-center gap-6 px-8 py-12 text-center max-w-7xl mx-auto">
+<a href="index.html" class="text-lg font-bold text-slate-200">SmartSpar</a>
+<p class="text-sm text-slate-400 max-w-lg">Unabhängige Produktvergleiche &amp; die besten Deals für die DACH-Region. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.</p>
+<div class="bg-slate-800 h-px w-full my-4"></div>
+<div class="flex flex-wrap justify-center gap-8">
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="index.html">Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="deals.html">Deals</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-home.html">Smart Home</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="smart-kitchen.html">Küche</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="gaming.html">Gaming</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="premium.html">Premium</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="blog.html">Blog</a>
+<a class="text-slate-400 text-xs font-medium uppercase tracking-widest hover:text-slate-100 transition-colors" href="newsletter.html">Newsletter</a>
+</div>
+<div class="flex flex-wrap justify-center gap-8 mt-2">
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="impressum.html">Impressum</a>
+<a class="text-slate-500 text-xs font-medium uppercase tracking-widest hover:text-slate-300 transition-colors" href="datenschutz.html">Datenschutz</a>
+</div>
+<p class="text-xs text-slate-500 mt-8 max-w-2xl leading-relaxed">
+© 2025 SmartSpar – Barend Jacobus de Klerk. Alle Rechte vorbehalten. Als Amazon-Partner verdienen wir an qualifizierten Verkäufen.
+</p>
+</div>
+</footer>
+
+</body>
+</html>
