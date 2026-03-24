@@ -54,9 +54,9 @@
               "on-background": "#181c1d",
               "on-primary": "#ffffff",
               "on-tertiary-fixed": "#161c24",
+              "tertiary-fixed-dim": "#c1c7d2",
               "tertiary-container": "#acb2bd",
               "on-primary-fixed-variant": "#693c00",
-              "tertiary-fixed-dim": "#c1c7d2",
               "primary": "#8a5100",
               "on-error-container": "#93000a",
               "secondary-fixed-dim": "#bbc7db",
@@ -88,6 +88,20 @@
       }
       .ghost-border {
         outline: 1px solid rgba(219, 194, 173, 0.2);
+      }
+      .filter-chip {
+        transition: all 0.2s ease;
+      }
+      .filter-chip.active {
+        background-color: #ff9900;
+        color: #653a00;
+        font-weight: 600;
+      }
+      .article-card {
+        display: flex;
+      }
+      .article-card.hidden-card {
+        display: none;
       }
     </style>
 </head>
@@ -167,11 +181,11 @@ Anleitungen, Vergleiche und Expertentipps – damit Sie die richtige Kaufentsche
 <section class="bg-surface py-8 border-b border-outline-variant/10">
 <div class="max-w-7xl mx-auto px-6">
 <div class="flex flex-wrap items-center gap-3 justify-center">
-<span class="px-5 py-2.5 rounded-full bg-primary-container text-on-primary-container text-sm font-semibold cursor-pointer">Alle</span>
-<span class="px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors">Anleitungen</span>
-<span class="px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors">Vergleiche</span>
-<span class="px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors">Tipps</span>
-<span class="px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors">Ratgeber</span>
+<button onclick="filterCards('alle')" class="filter-chip active px-5 py-2.5 rounded-full text-sm font-medium cursor-pointer transition-colors" data-filter="alle">Alle (43)</button>
+<button onclick="filterCards('review')" class="filter-chip px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors" data-filter="review">Reviews (10)</button>
+<button onclick="filterCards('vergleich')" class="filter-chip px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors" data-filter="vergleich">Vergleiche (10)</button>
+<button onclick="filterCards('wussten-sie')" class="filter-chip px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors" data-filter="wussten-sie">Wussten Sie (10)</button>
+<button onclick="filterCards('anleitung')" class="filter-chip px-5 py-2.5 rounded-full bg-surface-container-high text-on-surface-variant text-sm font-medium cursor-pointer hover:bg-surface-container-highest transition-colors" data-filter="anleitung">Anleitungen (13)</button>
 </div>
 </div>
 </section>
@@ -180,135 +194,855 @@ Anleitungen, Vergleiche und Expertentipps – damit Sie die richtige Kaufentsche
 <section class="bg-surface py-20">
 <div class="max-w-7xl mx-auto px-6">
 
-<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+<!-- ==================== REVIEWS (10) ==================== -->
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-8 section-heading" data-section="review">
+<span class="material-symbols-outlined text-primary align-middle mr-2">star</span>Reviews
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
 
-<!-- Card 1: Balkonkraftwerk anmelden -->
-<a href="balkonkraftwerk-anmelden.html" class="bg-surface-container-lowest rounded-xl ghost-border flex flex-col hover:editorial-shadow transition-all group overflow-hidden">
-<div class="p-8 flex flex-col flex-1">
-<div class="flex items-center justify-between mb-6">
-<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<!-- 1. Sony WH-1000XM6 Review -->
+<a href="review-sony-xm6.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/618GW-ehp+L._AC_SL500_.jpg" alt="Sony WH-1000XM6" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
 <span class="text-xs text-on-surface-variant">März 2025</span>
 </div>
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 flex items-center justify-center mb-5">
-<span class="material-symbols-outlined text-primary text-2xl">assignment</span>
-</div>
-<h3 class="text-xl font-black tracking-tight text-on-surface leading-tight mb-3 group-hover:text-primary transition-colors">Balkonkraftwerk anmelden: Schritt-für-Schritt</h3>
-<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-1">
-So melden Sie Ihr Balkonkraftwerk im Marktstammdatenregister an. Neue Regeln 2024/2025 einfach erklärt.
-</p>
-<div class="mt-auto pt-5 border-t border-outline-variant/10 flex items-center justify-between">
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Sony WH-1000XM6 Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Der neue Maßstab für Noise-Cancelling-Kopfhörer – leichter, besser klingend und mit verbessertem ANC.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
 <span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
 <span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
 </div>
 </div>
 </a>
 
-<!-- Card 2: Balkonkraftwerk Speicher nachrüsten -->
-<a href="balkonkraftwerk-speicher-nachruesten.html" class="bg-surface-container-lowest rounded-xl ghost-border flex flex-col hover:editorial-shadow transition-all group overflow-hidden">
-<div class="p-8 flex flex-col flex-1">
-<div class="flex items-center justify-between mb-6">
+<!-- 2. MacBook Neo Review -->
+<a href="review-macbook-neo.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/6189cEZ5VfL._AC_SL500_.jpg" alt="MacBook Neo" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">MacBook Neo Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Apples neues Flaggschiff-Notebook mit M5 Pro/Max Chip im ausführlichen Praxistest.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 3. Roborock Qrevo Curv 2 Review -->
+<a href="review-roborock-qrevo.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/61j4hvcglNL._AC_SL500_.jpg" alt="Roborock Qrevo Curv 2" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Roborock Qrevo Curv 2 Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Der Premium-Saugroboter mit adaptivem Fahrwerk und innovativer Kantenreinigung im Test.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 4. Samsung S95F OLED Review -->
+<a href="review-samsung-s95f.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71rpKRqhr1L._AC_SL500_.jpg" alt="Samsung S95F OLED" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Samsung S95F OLED Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Samsungs QD-OLED der dritten Generation – heller, farbgenauer und mit verbessertem Anti-Reflexionsfilter.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 5. Philips Airfryer XXL Review -->
+<a href="review-airfryer-xxl.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51V8Z0DwvfL._AC_SL500_.jpg" alt="Philips Airfryer XXL" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Philips Airfryer XXL Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Der meistverkaufte Airfryer Europas im Praxistest – Pommes, Hähnchen und Gemüse auf dem Prüfstand.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 6. MacBook Air M5 Review -->
+<a href="review-macbook-air-m5.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71ivj8pVbkL._AC_SL500_.jpg" alt="MacBook Air M5" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">MacBook Air M5 Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Das beliebteste MacBook wird noch besser – M5 Chip, 18h Akku und neues Kamerasystem.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 7. JURA J8 Review -->
+<a href="review-jura-j8.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51YJuneEz3L._AC_SL500_.jpg" alt="JURA J8" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">JURA J8 Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Schweizer Premium-Kaffeevollautomat mit 35 Spezialitäten und innovativem Milchsystem im Test.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 8. Galaxy S25 Review -->
+<a href="review-galaxy-s25.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/61vdHdhZ1-L._AC_SL500_.jpg" alt="Galaxy S25" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Galaxy S25 Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Samsungs Galaxy AI Flaggschiff mit Snapdragon 8 Elite und 7 Jahren Updates im Praxistest.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 9. Dreame X50 Ultra Review -->
+<a href="review-dreame-x50.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/61CnJ+9HuyL._AC_SL500_.jpg" alt="Dreame X50 Ultra" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Dreame X50 Ultra Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Der stärkste Saugroboter auf dem Markt – mit ausfahrbarem Seitenarm und 12.000 Pa Saugleistung.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 10. DeathAdder V4 Pro Review -->
+<a href="review-deathadder-v4.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="review">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71j6PDIwegL._AC_SL500_.jpg" alt="Razer DeathAdder V4 Pro" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Review</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Razer DeathAdder V4 Pro Review</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Razers legendäre ergonomische Gaming-Maus mit 8.000 Hz Polling Rate und Focus Pro 36K Sensor.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+</div>
+
+<!-- ==================== VERGLEICHE (10) ==================== -->
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-8 section-heading" data-section="vergleich">
+<span class="material-symbols-outlined text-primary align-middle mr-2">compare_arrows</span>Vergleiche
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+
+<!-- 11. MacBook Neo vs Air M5 -->
+<a href="vergleich-macbook-neo-vs-air-m5.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/6189cEZ5VfL._AC_SL500_.jpg" alt="MacBook Neo vs Air M5" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">MacBook Neo vs MacBook Air M5</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Welches MacBook ist das richtige für Sie? Pro-Power vs. Ultraportabilität im direkten Vergleich.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 12. Samsung S95F vs LG C5 -->
+<a href="vergleich-samsung-s95f-vs-lg-c5.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71rpKRqhr1L._AC_SL500_.jpg" alt="Samsung S95F vs LG C5" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Samsung S95F vs LG OLED C5</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">QD-OLED gegen WOLED – der große TV-Vergleich 2025 mit Bild, Gaming und Preis-Leistung.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 13. Roborock vs Dreame -->
+<a href="vergleich-roborock-vs-dreame.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/61j4hvcglNL._AC_SL500_.jpg" alt="Roborock vs Dreame" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Roborock vs Dreame: Saugroboter-Duell</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Die zwei besten Saugroboter-Marken im direkten Vergleich – Saugleistung, Navigation und Wischfunktion.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 14. Sony XM6 vs AirPods -->
+<a href="vergleich-sony-xm6-vs-airpods.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/618GW-ehp+L._AC_SL500_.jpg" alt="Sony XM6 vs AirPods" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Sony XM6 vs AirPods Max 2</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Zwei Premium-Kopfhörer, zwei Philosophien – welcher klingt besser und cancelt mehr Lärm?</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 15. Sage vs DeLonghi -->
+<a href="vergleich-sage-vs-delonghi.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51DfhB906dL._AC_SL500_.jpg" alt="Sage vs DeLonghi" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Sage vs DeLonghi Siebträger</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Barista Express vs Dedica Arte – welcher Einsteiger-Siebträger macht den besseren Espresso?</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 16. DeathAdder vs Superlight -->
+<a href="vergleich-deathadder-vs-superlight.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71j6PDIwegL._AC_SL500_.jpg" alt="DeathAdder vs Superlight" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">DeathAdder V4 vs G Pro Superlight 2</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Ergonomie vs. Leichtgewicht – die zwei beliebtesten Gaming-Mäuse im direkten Duell.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 17. BKW mit vs ohne Speicher -->
+<a href="vergleich-balkonkraftwerk-mit-ohne-speicher.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">solar_power</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
 <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Ratgeber</span>
 <span class="text-xs text-on-surface-variant">März 2025</span>
 </div>
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 flex items-center justify-center mb-5">
-<span class="material-symbols-outlined text-primary text-2xl">battery_saver</span>
-</div>
-<h3 class="text-xl font-black tracking-tight text-on-surface leading-tight mb-3 group-hover:text-primary transition-colors">Balkonkraftwerk Speicher nachrüsten: Lohnt es sich?</h3>
-<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-1">
-Kosten, Amortisation und die besten Speicherlösungen für Ihr Balkonkraftwerk im Vergleich.
-</p>
-<div class="mt-auto pt-5 border-t border-outline-variant/10 flex items-center justify-between">
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">BKW mit vs. ohne Speicher</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Lohnt sich ein Batteriespeicher fürs Balkonkraftwerk? Kosten, Amortisation und Empfehlungen.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
 <span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
 <span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
 </div>
 </div>
 </a>
 
-<!-- Card 3: Saugroboter & Tierhaare -->
-<a href="saugroboter-tierhaare-tipps.html" class="bg-surface-container-lowest rounded-xl ghost-border flex flex-col hover:editorial-shadow transition-all group overflow-hidden">
-<div class="p-8 flex flex-col flex-1">
-<div class="flex items-center justify-between mb-6">
+<!-- 18. Jackery vs EcoFlow vs Anker -->
+<a href="vergleich-jackery-vs-ecoflow-vs-anker.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">battery_charging_full</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Jackery vs EcoFlow vs Anker</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Drei Powerstation-Giganten im Vergleich – Kapazität, Ladezeit und Preis-Leistung.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 19. Galaxy S25 vs MacBook Neo -->
+<a href="vergleich-galaxy-s25-vs-macbook-neo.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/61vdHdhZ1-L._AC_SL500_.jpg" alt="Galaxy S25 vs MacBook Neo" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Galaxy S25 Ultra vs MacBook Neo</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Smartphone vs. Laptop – kann das Galaxy S25 Ultra mit DeX den MacBook Neo ersetzen?</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 20. JURA vs DeLonghi vs Sage -->
+<a href="vergleich-jura-vs-delonghi-vs-sage.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="vergleich">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51YJuneEz3L._AC_SL500_.jpg" alt="JURA vs DeLonghi vs Sage" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Vergleich</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">JURA vs DeLonghi vs Sage</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Drei Kaffeemaschinen-Philosophien im Vergleich – Vollautomat, Siebträger und Halbautomatik.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+</div>
+
+<!-- ==================== WUSSTEN SIE (10) ==================== -->
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-8 section-heading" data-section="wussten-sie">
+<span class="material-symbols-outlined text-primary align-middle mr-2">lightbulb</span>Wussten Sie schon?
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+
+<!-- 21. BKW im Winter -->
+<a href="wussten-sie-balkonkraftwerk-winter.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">ac_unit</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">BKW produzieren auch im Winter Strom</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">So viel Strom erzeugen Solarmodule bei Kälte und Schnee – 5 überraschende Fakten.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 22. Noise Cancelling Gesundheit -->
+<a href="wussten-sie-noise-cancelling-gesundheit.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/618GW-ehp+L._AC_SL500_.jpg" alt="Noise Cancelling Kopfhörer" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">ANC steigert die Konzentration um 60%</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Studien zu Konzentration, Stress und Schlaf – warum Noise Cancelling mehr als nur Musik ist.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 23. Saugroboter Kartierung -->
+<a href="wussten-sie-saugroboter-kartierung.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/61j4hvcglNL._AC_SL500_.jpg" alt="Saugroboter Kartierung" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Ihr Saugroboter erstellt eine 3D-Karte</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Wie LiDAR und KI Ihre Wohnung vermessen – und was der Roboter wirklich über Ihr Zuhause weiß.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 24. Smart Home Stromsparen -->
+<a href="wussten-sie-smart-home-stromsparen.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">thermostat</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Smart Home spart bis zu 30% Heizkosten</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Smarte Thermostate, Steckdosen und Beleuchtung – so senken Sie Ihre Energiekosten effektiv.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 25. Airfryer vs Backofen -->
+<a href="wussten-sie-airfryer-vs-backofen.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51V8Z0DwvfL._AC_SL500_.jpg" alt="Airfryer vs Backofen" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Airfryer spart 75% Energie vs. Backofen</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Stromkosten-Vergleich zwischen Airfryer und Backofen – so viel sparen Sie wirklich pro Jahr.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 26. Gaming Maus Polling Rate -->
+<a href="wussten-sie-gaming-maus-polling-rate.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71j6PDIwegL._AC_SL500_.jpg" alt="Gaming Maus Polling Rate" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">8.000 Hz Polling Rate macht den Unterschied</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">1000 vs 4000 vs 8000 Hz erklärt – was die Polling Rate wirklich bringt, mit Latenz-Vergleich.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 27. OLED Einbrennen -->
+<a href="wussten-sie-oled-einbrennen.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71rpKRqhr1L._AC_SL500_.jpg" alt="OLED Einbrennen" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">OLED Einbrennen ist 2025 kaum noch ein Problem</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Warum moderne OLEDs nicht mehr einbrennen – Samsung QD-OLED vs LG WOLED Schutzmechanismen.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 28. Kaffee Mahlgrad -->
+<a href="wussten-sie-kaffee-mahlgrad.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51YJuneEz3L._AC_SL500_.jpg" alt="Kaffee Mahlgrad" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Der Mahlgrad ist wichtiger als die Maschine</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Warum frisch gemahlen alles verändert – die richtige Mahlgrad-Einstellung für jeden Kaffee.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 29. MacBook Akku Lebensdauer -->
+<a href="wussten-sie-macbook-akku-lebensdauer.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71ivj8pVbkL._AC_SL500_.jpg" alt="MacBook Akku" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">So hält Ihr MacBook-Akku 10 Jahre</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">6 Tipps die Apple nicht verrät – Ladezyklen, optimiertes Laden und die richtige Temperatur.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 30. Powerstation Notstrom -->
+<a href="wussten-sie-powerstation-notstrom.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="wussten-sie">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">power</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Wussten Sie</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Powerstation hält den Kühlschrank 24h am Laufen</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Was kann eine Powerstation wirklich betreiben? Kühlschrank, Router, Laptop – die ehrliche Rechnung.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+</div>
+
+<!-- ==================== ANLEITUNGEN (13) ==================== -->
+<h2 class="text-2xl font-black tracking-tight text-on-surface mb-8 section-heading" data-section="anleitung">
+<span class="material-symbols-outlined text-primary align-middle mr-2">menu_book</span>Anleitungen
+</h2>
+<div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8 mb-16">
+
+<!-- 31. Balkonkraftwerk Montage -->
+<a href="anleitung-balkonkraftwerk-montage.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">construction</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Balkonkraftwerk montieren: 8 Schritte</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Schritt-für-Schritt Anleitung zur Selbstmontage – Werkzeug, Halterung und Verkabelung erklärt.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 32. Saugroboter einrichten -->
+<a href="anleitung-saugroboter-einrichten.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">smart_toy</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Saugroboter einrichten: Optimale Konfiguration</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">App, Kartierung und No-Go-Zonen richtig einrichten – so holen Sie das Maximum heraus.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 33. Powerstation mit Solar laden -->
+<a href="anleitung-powerstation-solar-laden.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">solar_power</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Powerstation mit Solar laden</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Anschluss, Ausrichtung und Ladezeiten – Komplett-Anleitung für Camping und Zuhause.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 34. Philips Hue einrichten -->
+<a href="anleitung-philips-hue-einrichten.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">lightbulb</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Philips Hue einrichten: Komplett-Guide</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Von Bridge bis Automation – Smart Home Beleuchtung für Einsteiger Schritt für Schritt erklärt.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 35. Smart Home mit Alexa einrichten -->
+<a href="anleitung-smart-home-alexa-einrichten.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">record_voice_over</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Smart Home mit Alexa einrichten</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Echo Dot, Hue und Steckdosen verbinden – Routinen erstellen, Schritt für Schritt erklärt.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 36. Airfryer erste Schritte -->
+<a href="anleitung-airfryer-erste-schritte.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/51V8Z0DwvfL._AC_SL500_.jpg" alt="Airfryer erste Schritte" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Airfryer richtig benutzen: 10 Tipps</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Temperatur, Öl und Vorheizen – 10 Tipps für Anfänger, um häufige Fehler zu vermeiden.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 37. Gaming Maus einrichten -->
+<a href="anleitung-gaming-maus-einrichten.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71j6PDIwegL._AC_SL500_.jpg" alt="Gaming Maus einrichten" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Gaming Maus optimieren: DPI &amp; Software</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">DPI, Polling Rate und Lift-Off-Distance – Razer Synapse und Logitech G HUB richtig einstellen.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 38. Espresso richtig zubereiten -->
+<a href="anleitung-espresso-richtig-zubereiten.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">coffee</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Perfekter Espresso zu Hause</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Mahlgrad, Dosierung und Temperatur – vom Anfänger zum Barista in 7 Schritten.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 39. OLED TV optimal einstellen -->
+<a href="anleitung-oled-tv-optimal-einstellen.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/71rpKRqhr1L._AC_SL500_.jpg" alt="OLED TV einstellen" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">OLED TV optimal einstellen</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Bildeinstellungen für Film, Gaming und Sport – Samsung S95F und LG C5 Schritt für Schritt kalibrieren.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 40. MacBook einrichten Tipps -->
+<a href="anleitung-macbook-einrichten-tipps.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-white flex items-center justify-center p-4 border-b border-outline-variant/10">
+<img src="https://m.media-amazon.com/images/I/6189cEZ5VfL._AC_SL500_.jpg" alt="MacBook einrichten" class="h-full w-auto object-contain" loading="lazy"/>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Neues MacBook einrichten: 15 Tipps</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">15 versteckte Einstellungen die Apple nicht zeigt – Akku schonen, Trackpad-Tricks und Tastenkürzel.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 41. Balkonkraftwerk anmelden -->
+<a href="balkonkraftwerk-anmelden.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">assignment</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-primary-fixed text-on-primary-fixed-variant">Anleitung</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Balkonkraftwerk anmelden: Schritt-für-Schritt</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">So melden Sie Ihr Balkonkraftwerk im Marktstammdatenregister an. Neue Regeln 2024/2025 einfach erklärt.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 42. Balkonkraftwerk Speicher nachrüsten -->
+<a href="balkonkraftwerk-speicher-nachruesten.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">battery_saver</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
+<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-secondary-container text-on-secondary-container">Ratgeber</span>
+<span class="text-xs text-on-surface-variant">März 2025</span>
+</div>
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">BKW Speicher nachrüsten: Lohnt es sich?</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Kosten, Amortisation und die besten Speicherlösungen für Ihr Balkonkraftwerk im Vergleich.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
+<span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
+<span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
+</div>
+</div>
+</a>
+
+<!-- 43. Saugroboter Tierhaare Tipps -->
+<a href="saugroboter-tierhaare-tipps.html" class="article-card bg-surface-container-lowest rounded-xl ghost-border flex-col hover:editorial-shadow transition-all group overflow-hidden" data-category="anleitung">
+<div class="h-40 bg-surface-container flex items-center justify-center p-4 border-b border-outline-variant/10">
+<span class="material-symbols-outlined text-primary" style="font-size:64px;">pets</span>
+</div>
+<div class="p-6 flex flex-col flex-1">
+<div class="flex items-center justify-between mb-4">
 <span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-tertiary-fixed text-on-tertiary-fixed">Tipps</span>
 <span class="text-xs text-on-surface-variant">März 2025</span>
 </div>
-<div class="w-12 h-12 rounded-xl bg-primary-container/15 flex items-center justify-center mb-5">
-<span class="material-symbols-outlined text-primary text-2xl">pets</span>
-</div>
-<h3 class="text-xl font-black tracking-tight text-on-surface leading-tight mb-3 group-hover:text-primary transition-colors">Saugroboter &amp; Tierhaare: 7 Tipps für Haustierbesitzer</h3>
-<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-1">
-Die wichtigsten Tipps für den perfekten Saugroboter-Einsatz mit Hunden und Katzen.
-</p>
-<div class="mt-auto pt-5 border-t border-outline-variant/10 flex items-center justify-between">
+<h3 class="text-lg font-black tracking-tight text-on-surface leading-tight mb-2 group-hover:text-primary transition-colors">Saugroboter &amp; Tierhaare: 7 Tipps</h3>
+<p class="text-sm text-on-surface-variant leading-relaxed mb-4 flex-1">Die wichtigsten Tipps für den perfekten Saugroboter-Einsatz mit Hunden und Katzen.</p>
+<div class="mt-auto pt-4 border-t border-outline-variant/10 flex items-center justify-between">
 <span class="text-sm font-semibold text-primary group-hover:underline">Artikel lesen</span>
 <span class="material-symbols-outlined text-primary text-sm group-hover:translate-x-1 transition-transform">arrow_forward</span>
 </div>
 </div>
 </a>
 
-<!-- Card 4: Coming Soon - MacBook Neo vs MacBook Air M5 -->
-<div class="bg-surface-container-lowest rounded-xl ghost-border flex flex-col overflow-hidden opacity-60">
-<div class="p-8 flex flex-col flex-1">
-<div class="flex items-center justify-between mb-6">
-<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant">Vergleich</span>
-<span class="text-xs text-on-surface-variant font-medium">Demnächst</span>
-</div>
-<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center mb-5">
-<span class="material-symbols-outlined text-on-surface-variant text-2xl">laptop_mac</span>
-</div>
-<h3 class="text-xl font-black tracking-tight text-on-surface leading-tight mb-3">MacBook Neo vs MacBook Air M5: Welches ist das richtige für Sie?</h3>
-<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-1">
-Dieser Artikel wird in Kürze veröffentlicht.
-</p>
-<div class="mt-auto pt-5 border-t border-outline-variant/10 flex items-center gap-2">
-<span class="material-symbols-outlined text-on-surface-variant text-sm">schedule</span>
-<span class="text-sm text-on-surface-variant">In Vorbereitung</span>
-</div>
-</div>
 </div>
 
-<!-- Card 5: Coming Soon - Samsung S95F vs LG OLED C5 -->
-<div class="bg-surface-container-lowest rounded-xl ghost-border flex flex-col overflow-hidden opacity-60">
-<div class="p-8 flex flex-col flex-1">
-<div class="flex items-center justify-between mb-6">
-<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant">Vergleich</span>
-<span class="text-xs text-on-surface-variant font-medium">Demnächst</span>
-</div>
-<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center mb-5">
-<span class="material-symbols-outlined text-on-surface-variant text-2xl">live_tv</span>
-</div>
-<h3 class="text-xl font-black tracking-tight text-on-surface leading-tight mb-3">Samsung S95F vs LG OLED C5: Der große TV-Vergleich</h3>
-<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-1">
-Dieser Artikel wird in Kürze veröffentlicht.
-</p>
-<div class="mt-auto pt-5 border-t border-outline-variant/10 flex items-center gap-2">
-<span class="material-symbols-outlined text-on-surface-variant text-sm">schedule</span>
-<span class="text-sm text-on-surface-variant">In Vorbereitung</span>
-</div>
-</div>
-</div>
-
-<!-- Card 6: Coming Soon - Roborock vs Dreame -->
-<div class="bg-surface-container-lowest rounded-xl ghost-border flex flex-col overflow-hidden opacity-60">
-<div class="p-8 flex flex-col flex-1">
-<div class="flex items-center justify-between mb-6">
-<span class="text-[10px] font-bold uppercase tracking-widest px-3 py-1.5 rounded-full bg-surface-container-high text-on-surface-variant">Vergleich</span>
-<span class="text-xs text-on-surface-variant font-medium">Demnächst</span>
-</div>
-<div class="w-12 h-12 rounded-xl bg-surface-container-high flex items-center justify-center mb-5">
-<span class="material-symbols-outlined text-on-surface-variant text-2xl">cleaning_services</span>
-</div>
-<h3 class="text-xl font-black tracking-tight text-on-surface leading-tight mb-3">Roborock vs Dreame: Welcher Saugroboter gewinnt?</h3>
-<p class="text-sm text-on-surface-variant leading-relaxed mb-6 flex-1">
-Dieser Artikel wird in Kürze veröffentlicht.
-</p>
-<div class="mt-auto pt-5 border-t border-outline-variant/10 flex items-center gap-2">
-<span class="material-symbols-outlined text-on-surface-variant text-sm">schedule</span>
-<span class="text-sm text-on-surface-variant">In Vorbereitung</span>
-</div>
-</div>
-</div>
-
-</div>
 </div>
 </section>
 
@@ -373,6 +1107,47 @@ Dieser Artikel wird in Kürze veröffentlicht.
 </p>
 </div>
 </footer>
+
+<!-- Filter Script -->
+<script>
+function filterCards(category) {
+  // Update active chip
+  document.querySelectorAll('.filter-chip').forEach(chip => {
+    chip.classList.remove('active');
+    chip.classList.add('bg-surface-container-high', 'text-on-surface-variant');
+  });
+  const activeChip = document.querySelector('[data-filter="' + category + '"]');
+  activeChip.classList.add('active');
+  activeChip.classList.remove('bg-surface-container-high', 'text-on-surface-variant');
+
+  // Show/hide cards and section headings
+  const cards = document.querySelectorAll('.article-card');
+  const headings = document.querySelectorAll('.section-heading');
+
+  if (category === 'alle') {
+    cards.forEach(card => card.classList.remove('hidden-card'));
+    headings.forEach(h => h.style.display = '');
+    document.querySelectorAll('.grid').forEach(g => g.style.display = '');
+  } else {
+    cards.forEach(card => {
+      if (card.dataset.category === category) {
+        card.classList.remove('hidden-card');
+      } else {
+        card.classList.add('hidden-card');
+      }
+    });
+    headings.forEach(h => {
+      if (h.dataset.section === category) {
+        h.style.display = '';
+        h.nextElementSibling.style.display = '';
+      } else {
+        h.style.display = 'none';
+        h.nextElementSibling.style.display = 'none';
+      }
+    });
+  }
+}
+</script>
 
 </body>
 </html>
