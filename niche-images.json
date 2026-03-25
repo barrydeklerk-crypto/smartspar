@@ -1,0 +1,15 @@
+{
+  "balkonkraftwerk": {
+    "Solarway BKW": "https://m.media-amazon.com/images/I/815SB2M8RqL._AC_SL500_.jpg",
+    "VALE BKW": "https://m.media-amazon.com/images/I/81WxGnbzHOL._AC_SL500_.jpg",
+    "EcoFlow Inverter": "https://m.media-amazon.com/images/I/51q4sSUl4iL._AC_SL500_.jpg",
+    "Growatt NOAH": "https://m.media-amazon.com/images/I/41O+DLi5rML._AC_SL500_.jpg"
+  },
+  "saugroboter_tierhaare": {
+    "Dreame L10s": "https://m.media-amazon.com/images/I/61lplAb0lwL._AC_SL500_.jpg",
+    "Roborock QV 35A": "https://m.media-amazon.com/images/I/61M8glOLVyL._AC_SL500_.jpg",
+    "ECOVACS X2": "https://m.media-amazon.com/images/I/61BMEuX1MjL._AC_SL500_.jpg",
+    "NARWAL Flow": "https://m.media-amazon.com/images/I/61FYLvsbwIL._AC_SL500_.jpg",
+    "SwitchBot K11+": "https://m.media-amazon.com/images/I/61gfaqY+7NL._AC_SL500_.jpg"
+  }
+}
